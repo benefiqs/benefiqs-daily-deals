@@ -9,3 +9,4 @@ Public hosting for the Benefiqs daily deals pipeline. Nothing here is published 
 - `scripts/docx_to_json.py` reads the docx into JSON
 - `scripts/panel_check.py` marks each item READY, HOLD or SKIP against the panel lists and the log
 - `tests/` parser test files. Not real batches
+- `site/` the public deals page (`site/deals/index.html`), built by `scripts/build_deals_page.py` from `published_log.json` and the docx files. Cloudflare Pages deploys this folder. Rebuilt daily by the expiry task.

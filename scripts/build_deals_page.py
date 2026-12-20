@@ -61,7 +61,7 @@ bank_opts = ''.join(f'<option value="{esc(b)}">{esc(b)}</option>' for b in banks
 page = f'''<!DOCTYPE html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Credit Card Deals and Hacks in India | Benefiqs</title>
 <meta name="description" content="Current credit card offers and reward hacks for Indian cardholders, checked and updated by Benefiqs.">
-<link rel="canonical" href="https://benefiqs.com/deals/"><meta name="theme-color" content="#020609">
+<link rel="canonical" href="https://deals.benefiqs.com/deals/"><meta name="theme-color" content="#020609">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{{--blue:#005182;--teal:#54CCCC;--bg:#020609;--panel:#0b141b;--line:#1b2a36;--text:#e8eef3;--muted:#8fa3b3}}

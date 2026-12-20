@@ -42,5 +42,49 @@
   "validityEnd": "2026-12-31",
   "batchSha256": "4899df7751da0ce694e4332e4380bf8a219ddd6453d9455794f6590e01b33e27",
   "source": "backfill on Prem's chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-20T10:50:10+00:00",
+  "contentCode": "HACK-AMEXAI-01",
+  "type": "HACK",
+  "title": "Air India Maharaja Club Partners with American Express - Transfer MR Points to Maharaja Points",
+  "bank": "American Express",
+  "validityEnd": "Ongoing",
+  "batchSha256": "4899df7751da0ce694e4332e4380bf8a219ddd6453d9455794f6590e01b33e27",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-20T10:50:10+00:00",
+  "contentCode": "HACK-ESIM-01",
+  "type": "HACK",
+  "title": "Get Free eSIMs with Visa and Mastercard Credit Cards for International Travel",
+  "bank": "",
+  "validityEnd": "Ongoing",
+  "batchSha256": "4899df7751da0ce694e4332e4380bf8a219ddd6453d9455794f6590e01b33e27",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-20",
+  "publishedAt": "2026-12-20T10:50:10+00:00",
+  "contentCode": "KOTAK-FASH-01",
+  "type": "DEAL",
+  "title": "Kotak Visa Credit Cards December Fashion Bundle - Lifestyle 15% Off Sephora 10% Off Ajio Luxe 10% Off",
+  "bank": "Kotak Mahindra",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "8a6301284b967561743e0452b4667a1a974a94a0076525082bfbe70d532fcc89",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-20",
+  "publishedAt": "2026-12-20T10:50:10+00:00",
+  "contentCode": "HACK-KOTAKEOSS-01",
+  "type": "HACK",
+  "title": "Stack Kotak Visa Fashion Discounts with End-of-Season Sales for Up to 60% Total Savings",
+  "bank": "Kotak Mahindra",
+  "validityEnd": "Ongoing",
+  "batchSha256": "8a6301284b967561743e0452b4667a1a974a94a0076525082bfbe70d532fcc89",
+  "source": "Prem chat instruction 2026-12-20"
  }
 ]

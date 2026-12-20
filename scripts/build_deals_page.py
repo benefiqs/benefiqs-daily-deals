@@ -105,7 +105,11 @@ for it in items:
     img = ''
     if it.get('imgSrc'):
         make_offer_image.make(it, os.path.join(d, 'offer.png'))
-        img = '<div class="thumb' + (' dim' if it['ended'] else '') + '"><img src="offer.png" alt="" width="1200" height="628"></div>'
+        import hashlib
+        h = hashlib.sha256(open(os.path.join(d, 'offer.png'), 'rb').read()).hexdigest()[:10]
+        it['imgName'] = f'offer-{h}.png'
+        os.replace(os.path.join(d, 'offer.png'), os.path.join(d, it['imgName']))
+        img = '<div class="thumb' + (' dim' if it['ended'] else '') + '"><img src="' + it['imgName'] + '" alt="" width="1200" height="628"></div>'
     end = 'Ended' if it['ended'] else ('Ongoing' if it['ongoing'] else 'Valid till ' + fmt(it.get('validityEnd')))
     url = f"{BASE}/o/{slugs[code]}/"
     plain = re.sub(r'\s+', ' ', (it.get('summary') or it.get('applicability') or '')).strip()
@@ -113,11 +117,11 @@ for it in items:
     ogt = ('Offer ended: ' if it['ended'] else '') + it['title']
     og = (f'<meta name="description" content="{esc(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="Benefiqs">'
           f'<meta property="og:title" content="{esc(ogt)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">'
-          + (f'<meta property="og:image" content="{url}offer.png"><meta property="og:image:secure_url" content="{url}offer.png"><meta property="og:image:type" content="image/png">'
+          + (f'<meta property="og:image" content="{url}{it["imgName"]}"><meta property="og:image:secure_url" content="{url}{it["imgName"]}"><meta property="og:image:type" content="image/png">'
              f'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="628"><meta property="og:image:alt" content="{esc(it["title"])}">'
              if it.get('imgSrc') else '')
           + f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(ogt)}"><meta name="twitter:description" content="{esc(desc)}">'
-          + (f'<meta name="twitter:image" content="{url}offer.png">' if it.get('imgSrc') else ''))
+          + (f'<meta name="twitter:image" content="{url}{it["imgName"]}">' if it.get('imgSrc') else ''))
     banner = ('<div class="ended"><b>This offer has ended.</b> It is no longer available. Benefiqs tracks new card offers every day.</div>' if it['ended'] else '')
     appblk = (f'<div class="app"><p>' + ('Find live offers and the best card for every spend.' if it['ended'] else 'Know which card to use before you pay.') +
               f'</p><a href="{CTA_URL}">{CTA_TEXT}</a></div>')

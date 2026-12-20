@@ -61,7 +61,7 @@ def main(path):
         it["bankList"] = split_list(it.get("banks"))
         it["appliesCardList"] = split_list(it.get("appliesCards"))
         it["excludedCardList"] = split_list(it.get("excludedCards"))
-        it["ongoing"] = (it.get("validityEnd", "").strip().lower() in ("", "ongoing"))
+        it["ongoing"] = (it.get("validityEnd", "").strip().lower() == "" or it.get("validityEnd", "").strip().lower().startswith("ongoing"))
     json.dump(items, sys.stdout, indent=1, ensure_ascii=False)
 
 if __name__ == "__main__":

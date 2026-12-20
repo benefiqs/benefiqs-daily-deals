@@ -240,5 +240,27 @@
   "validityEnd": "Ongoing",
   "batchSha256": "8f078e7c22b1b90c52555942df0b48c0ca650bdd884dc15df78ad2df7584b602",
   "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-20T11:12:01+00:00",
+  "contentCode": "SBI-CLEARTAX-01",
+  "type": "DEAL",
+  "title": "SBI Card x ClearTax - 75% Off on All Tax Filing Plans",
+  "bank": "SBI Card",
+  "validityEnd": "2027-03-31",
+  "batchSha256": "dc22a57d3c342aa831da6946f24d8eab9d0880c734022130dea725c2a436af58",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-20T11:12:01+00:00",
+  "contentCode": "HACK-AMEXTAJ-01",
+  "type": "HACK",
+  "title": "Amex MR Points to Taj Vouchers - Almost 2X Value vs Amazon Gift Cards",
+  "bank": "American Express",
+  "validityEnd": "Ongoing",
+  "batchSha256": "dc22a57d3c342aa831da6946f24d8eab9d0880c734022130dea725c2a436af58",
+  "source": "Prem chat instruction 2026-12-20"
  }
 ]

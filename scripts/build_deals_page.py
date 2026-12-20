@@ -25,9 +25,8 @@ slug_path = os.path.join(SITE_REPO, 'deal_slugs.json')
 slugs = json.load(open(slug_path)) if os.path.exists(slug_path) else {}
 cache, items = {}, []
 for e in log:
-    if e.get('expiredAt'): continue
     v = e.get('validityEnd', '')
-    if v and not v.lower().startswith('ongoing') and v < today: continue
+    ended = bool(e.get('expiredAt')) or bool(v and not v.lower().startswith('ongoing') and v < today)
     p = os.path.join(ROOT, 'docs', e['date'], f"Benefiqs_Deals_Hacks_{e['date']}.docx")
     if p not in cache: cache[p] = json.loads(subprocess.check_output([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'docx_to_json.py'), p]))
     it = next(x for x in cache[p] if x['contentCode'] == e['contentCode'])
@@ -37,6 +36,7 @@ for e in log:
     if imgs:
         it['imgSrc'] = imgs[0]
     it['bankShow'] = e.get('bank') or ''
+    it['ended'] = ended
     items.append(it)
 def esc(s): return html.escape(s or '')
 def lines(s):
@@ -50,13 +50,17 @@ def fmt(d):
 items.sort(key=lambda x: (x['type'] != 'DEAL', x.get('validityEnd') or '9999', x['title']))
 
 M = 'https://benefiqs.com'
+BASE = 'https://deals.benefiqs.com'
+# Where the "Get Benefiqs" buttons go. Set to the app store link when it is ready.
+CTA_URL = os.environ.get('DEALS_CTA_URL') or 'https://benefiqs.com/'
+CTA_TEXT = 'Get Benefiqs'
 NAV = [('Home','/'),('How It Works','/#how-it-works'),('Features','/#features'),('Deals & Hacks','/#deals'),('Lounge Access','/#lounge'),('FAQs','/faqs')]
 FOOT = [('Product',[('Features','/#features'),('How it works','/#how-it-works'),('Deals & Hacks','/#deals'),('Lounge Access','/#lounge')]),
         ('Company',[('About','/about'),('Contact','/contact'),('FAQs','/faqs')]),
         ('Legal',[('Privacy Policy','/privacy-terms'),('Terms of Use','/termsofuse'),('Grievance Redressal','/grievance-officer'),('Disclaimer','/disclaimer')])]
 HEADER = ('<header class="hd"><div class="wrap bar"><a class="lg" href="%s/"><img src="/brand/logo-white.png" alt="Benefiqs" width="212" height="52"></a>' % M
   + '<nav class="pill">' + ''.join(f'<a href="{M}{h}"' + (' class="on"' if i == 3 else '') + f'>{esc(t)}</a>' for i,(t,h) in enumerate(NAV)) + '</nav>'
-  + f'<a class="cta" href="{M}/">Get started &#8377;49/month<small>Founding member price</small></a></div></header>')
+  + f'<a class="cta" href="{CTA_URL}">Get started &#8377;49/month<small>Founding member price</small></a></div></header>')
 FOOTER = ('<footer class="ft"><div class="wrap fgrid"><div class="fabout"><a href="%s/"><img src="/brand/logo-white.png" alt="Benefiqs" width="180" height="44"></a>' % M
   + '<p>Benefiqs helps you make smarter credit-card decisions by understanding your spending and matching it with the cards, rewards and opportunities that matter.</p></div>'
   + ''.join(f'<div><h5>{t}</h5>' + ''.join(f'<a href="{M}{h}">{esc(x)}</a>' for x,h in ls) + '</div>' for t,ls in FOOT)
@@ -79,6 +83,10 @@ a{color:var(--teal)}.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .end{margin-left:auto}h1{font-size:clamp(24px,3.6vw,34px);line-height:1.25;font-weight:600;margin:14px 0 8px}.appl{color:var(--muted);margin:0 0 6px}
 h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:22px 0 8px;font-weight:500}
 .body p,.body li{font-size:15.5px;color:#e6eef3}ul,ol{padding-left:22px;margin:0}li{margin:4px 0}.src a{display:block;margin:4px 0;word-break:break-word}.muted{color:var(--muted)}
+.ended{background:#2a1a1a;border:1px solid #6b2b2b;color:#ffd7d7;border-radius:12px;padding:12px 16px;margin:0 0 14px;font-size:15px}
+.ended b{color:#fff}.thumb.dim img{filter:grayscale(1) brightness(.6)}
+.app{margin:26px 0 0;padding:18px 20px;border-radius:14px;background:linear-gradient(135deg,#005182,#0a2a3a);display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.app p{margin:0;color:#fff;font-size:15.5px}.app a{background:var(--teal);color:#041119;text-decoration:none;font-weight:600;border-radius:999px;padding:10px 22px;white-space:nowrap}
 .note{max-width:760px;margin:22px auto 56px;color:var(--muted);font-size:13px}
 .ft{background:#0B0E1A;border-top:1px solid var(--line);padding:56px 0 28px}.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
 .fabout img{height:36px;width:auto}.fabout p{color:var(--muted);font-size:14px;max-width:360px}
@@ -97,17 +105,31 @@ for it in items:
     img = ''
     if it.get('imgSrc'):
         shutil.copy(it['imgSrc'], os.path.join(d, 'offer.png'))
-        img = '<div class="thumb"><img src="offer.png" alt="" width="1200" height="628"></div>'
-    end = 'Ongoing' if it['ongoing'] else 'Valid till ' + fmt(it.get('validityEnd'))
+        img = '<div class="thumb' + (' dim' if it['ended'] else '') + '"><img src="offer.png" alt="" width="1200" height="628"></div>'
+    end = 'Ended' if it['ended'] else ('Ongoing' if it['ongoing'] else 'Valid till ' + fmt(it.get('validityEnd')))
+    url = f"{BASE}/o/{slugs[code]}/"
+    plain = re.sub(r'\s+', ' ', (it.get('summary') or it.get('applicability') or '')).strip()
+    desc = (plain[:157] + '...') if len(plain) > 160 else plain
+    ogt = ('Offer ended: ' if it['ended'] else '') + it['title']
+    og = (f'<meta name="description" content="{esc(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="Benefiqs">'
+          f'<meta property="og:title" content="{esc(ogt)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">'
+          + (f'<meta property="og:image" content="{url}offer.png"><meta property="og:image:secure_url" content="{url}offer.png"><meta property="og:image:type" content="image/png">'
+             f'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="628"><meta property="og:image:alt" content="{esc(it["title"])}">'
+             if it.get('imgSrc') else '')
+          + f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(ogt)}"><meta name="twitter:description" content="{esc(desc)}">'
+          + (f'<meta name="twitter:image" content="{url}offer.png">' if it.get('imgSrc') else ''))
+    banner = ('<div class="ended"><b>This offer has ended.</b> It is no longer available. Benefiqs tracks new card offers every day.</div>' if it['ended'] else '')
+    appblk = (f'<div class="app"><p>' + ('Find live offers and the best card for every spend.' if it['ended'] else 'Know which card to use before you pay.') +
+              f'</p><a href="{CTA_URL}">{CTA_TEXT}</a></div>')
     src = ''.join(f'<a href="{esc(s["url"])}" target="_blank" rel="noopener nofollow">{esc(s["name"] or "Official offer page")} &#8599;</a>' for s in it['official'])
     src_block = f'<div class="src"><h2>Official source</h2>{src}</div>' if src else '<div class="src"><h2>Source</h2><p class="muted">Compiled by Benefiqs. Confirm with your bank before you pay.</p></div>'
     steps = ''.join(f'<li>{esc(s)}</li>' for s in it['steps'])
-    page = (f'<!DOCTYPE html><html lang="en-IN"><head>{HEAD}<title>{esc(it["title"])} | Benefiqs</title>{STYLE}</head><body>{HEADER}'
-      f'<main class="wrap"><article class="card">{img}<div class="body"><div class="meta"><span class="tag {it["type"].lower()}">{it["type"]}</span>'
+    page = (f'<!DOCTYPE html><html lang="en-IN"><head>{HEAD}<title>{esc(ogt)} | Benefiqs</title>{og}{STYLE}</head><body>{HEADER}'
+      f'<main class="wrap"><article class="card">{img}<div class="body">{banner}<div class="meta"><span class="tag {it["type"].lower()}">{it["type"]}</span>'
       f'<span>{esc(it["bankShow"] or "Multiple banks")}</span><span>{esc(it.get("category"))}</span><span class="end">{end}</span></div>'
       f'<h1>{esc(it["title"])}</h1><p class="appl">{esc(it.get("applicability"))}</p>'
       f'<h2>What is this</h2>{lines(it.get("summary"))}<h2>Reward structure</h2>{lines(it.get("rewardStructure"))}'
-      f'<h2>How to avail</h2><ol>{steps}</ol><h2>Pro tip</h2>{lines(it.get("proTip"))}<h2>Important notes</h2>{lines(it.get("importantNotes"))}{src_block}</div></article>'
+      f'<h2>How to avail</h2><ol>{steps}</ol><h2>Pro tip</h2>{lines(it.get("proTip"))}<h2>Important notes</h2>{lines(it.get("importantNotes"))}{src_block}{appblk}</div></article>'
       f'<p class="note">Offers are set by banks, card networks and merchants, and can change or end without notice. Check the issuer\'s terms before you pay. '
       f'Benefiqs does not give financial advice and is not paid for listing these offers. Updated {fmt(today)}.</p></main>{FOOTER}</body></html>')
     open(os.path.join(d, 'index.html'), 'w').write(page)
@@ -115,6 +137,6 @@ json.dump(dict(sorted(slugs.items())), open(slug_path, 'w'), indent=1)
 open(os.path.join(site, '_redirects'), 'w').write('/ https://benefiqs.com/ 302\n/deals https://benefiqs.com/ 302\n/deals/* https://benefiqs.com/ 302\n')
 open(os.path.join(site, '_headers'), 'w').write('/*\n  X-Robots-Tag: noindex, nofollow, noarchive\n  Referrer-Policy: no-referrer\n')
 open(os.path.join(site, '404.html'), 'w').write('<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Benefiqs</title><meta http-equiv="refresh" content="0; url=https://benefiqs.com/">')
-live = {it['contentCode'] for it in items}
+live = {it['contentCode'] for it in items if not it['ended']}
 open(os.path.join(SITE_REPO, 'deal_links.txt'), 'w').write(''.join(f"{c}\thttps://deals.benefiqs.com/o/{slugs[c]}/\n" for c in sorted(live)))
-print(len(items), 'offer pages in', site)
+print(len(items), 'offer pages (', sum(i['ended'] for i in items), 'ended ) in', site)

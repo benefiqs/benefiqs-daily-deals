@@ -1,0 +1,534 @@
+{
+ "_source": "admin.benefiqs.com Deals & Hacks form pick-lists, read 2026-12-20. The publisher refreshes this file on each run.",
+ "banks": [
+  "CRED (IDFC First)",
+  "Kiwi (Yes Bank)",
+  "Niyo (SBM Bank)",
+  "Scapia (Federal Bank)",
+  "OneCard (SBM Bank)",
+  "Federal Bank",
+  "Bank of Baroda",
+  "HSBC",
+  "Standard Chartered",
+  "AU Small Finance",
+  "RBL Bank",
+  "Yes Bank",
+  "IndusInd Bank",
+  "IDFC First Bank",
+  "Kotak Mahindra",
+  "American Express",
+  "Axis Bank",
+  "ICICI Bank",
+  "SBI Card",
+  "HDFC Bank"
+ ],
+ "networks": [
+  "Visa",
+  "Mastercard",
+  "Amex",
+  "RuPay",
+  "Diners"
+ ],
+ "cards": [
+  {
+   "name": "IndusInd Bank Platinum Aura Edge Credit Card",
+   "id": "C166"
+  },
+  {
+   "name": "IRCTC HDFC Bank Credit Card",
+   "id": "C165"
+  },
+  {
+   "name": "Axis Bank Reserve Credit Card",
+   "id": "C164"
+  },
+  {
+   "name": "ICICI Bank Platinum Chip Credit Card",
+   "id": "C163"
+  },
+  {
+   "name": "IDFC FIRST Power+ Credit Card",
+   "id": "C162"
+  },
+  {
+   "name": "IndianOil RBL Bank XTRA Credit Card",
+   "id": "C161"
+  },
+  {
+   "name": "ixigo AU Credit Card",
+   "id": "C160"
+  },
+  {
+   "name": "MakeMyTrip ICICI Bank Credit Card",
+   "id": "C159"
+  },
+  {
+   "name": "IRCTC SBI Card Premier",
+   "id": "C158"
+  },
+  {
+   "name": "IRCTC SBI Card",
+   "id": "C157"
+  },
+  {
+   "name": "Kotak 811 Dream Different Credit Card (Visa)",
+   "id": "C156"
+  },
+  {
+   "name": "IndiGo IDFC FIRST Dual Credit Card",
+   "id": "C155"
+  },
+  {
+   "name": "KrisFlyer SBI Card",
+   "id": "C154"
+  },
+  {
+   "name": "SBI Card MILES PRIME",
+   "id": "C153"
+  },
+  {
+   "name": "Titan SBI Card",
+   "id": "C152"
+  },
+  {
+   "name": "IDFC FIRST Hello Cashback Credit Card",
+   "id": "C150"
+  },
+  {
+   "name": "Axis Bank Horizon Credit Card",
+   "id": "C117"
+  },
+  {
+   "name": "American Express Platinum Travel Credit Card",
+   "id": "C119"
+  },
+  {
+   "name": "HSBC Live+ Credit Card",
+   "id": "C149"
+  },
+  {
+   "name": "Eternal SBI Card",
+   "id": "C148"
+  },
+  {
+   "name": "Tata Neu Plus SBI Card",
+   "id": "C147"
+  },
+  {
+   "name": "Tata Neu Infinity SBI Card",
+   "id": "C146"
+  },
+  {
+   "name": "Flipkart SBI Credit Card",
+   "id": "C145"
+  },
+  {
+   "name": "Swiggy ORNGE HDFC Bank Credit Card",
+   "id": "C144"
+  },
+  {
+   "name": "Swiggy BLCK HDFC Bank Credit Card",
+   "id": "C143"
+  },
+  {
+   "name": "IDFC FIRST Ashva",
+   "id": "C142"
+  },
+  {
+   "name": "IDFC FIRST Mayura",
+   "id": "C141"
+  },
+  {
+   "name": "Standard Chartered EaseMyTrip Credit Card",
+   "id": "C140"
+  },
+  {
+   "name": "IndiGo Kotak Premium Credit Card",
+   "id": "C139"
+  },
+  {
+   "name": "IndiGo Kotak Credit Card",
+   "id": "C138"
+  },
+  {
+   "name": "IndianOil Kotak Credit Card",
+   "id": "C137"
+  },
+  {
+   "name": "Kotak Cashback+ Credit Card",
+   "id": "C136"
+  },
+  {
+   "name": "RBL World Safari Credit Card",
+   "id": "C135"
+  },
+  {
+   "name": "HSBC Premier Credit Card",
+   "id": "C134"
+  },
+  {
+   "name": "American Express SmartEarn Credit Card",
+   "id": "C133"
+  },
+  {
+   "name": "American Express Membership Rewards Credit Card",
+   "id": "C132"
+  },
+  {
+   "name": "American Express Gold Card",
+   "id": "C131"
+  },
+  {
+   "name": "American Express Platinum Reserve Credit Card",
+   "id": "C130"
+  },
+  {
+   "name": "Axis Atlas Credit Card",
+   "id": "C129"
+  },
+  {
+   "name": "Amazon Pay ICICI Bank Credit Card",
+   "id": "C128"
+  },
+  {
+   "name": "Marriott Bonvoy HDFC Bank Credit Card",
+   "id": "C127"
+  },
+  {
+   "name": "Axis Bank Olympus Credit Card",
+   "id": "C126"
+  },
+  {
+   "name": "IndusInd EazyDiner Platinum",
+   "id": "C125"
+  },
+  {
+   "name": "HDFC Pixel Play",
+   "id": "C123"
+  },
+  {
+   "name": "SBI Card Miles Elite",
+   "id": "C118"
+  },
+  {
+   "name": "ICICI Emeralde Private Metal",
+   "id": "C115"
+  },
+  {
+   "name": "Etihad Guest BOBCARD Premium",
+   "id": "C111"
+  },
+  {
+   "name": "IndusInd Pinnacle",
+   "id": "C110"
+  },
+  {
+   "name": "HDFC Diners Club Privilege",
+   "id": "C109"
+  },
+  {
+   "name": "SBI BPCL Octane",
+   "id": "C105"
+  },
+  {
+   "name": "PhonePe SBI Card SELECT BLACK",
+   "id": "C102"
+  },
+  {
+   "name": "CRED IndusInd Bank RuPay Credit Card",
+   "id": "C100"
+  },
+  {
+   "name": "Kiwi RuPay",
+   "id": "C099"
+  },
+  {
+   "name": "Scapia Federal Credit Card (Visa + RuPay)",
+   "id": "C097"
+  },
+  {
+   "name": "OneCard Metal",
+   "id": "C095"
+  },
+  {
+   "name": "Federal Signet",
+   "id": "C094"
+  },
+  {
+   "name": "Federal Celesta",
+   "id": "C093"
+  },
+  {
+   "name": "BOB Eterna",
+   "id": "C090"
+  },
+  {
+   "name": "HSBC Platinum",
+   "id": "C089"
+  },
+  {
+   "name": "HSBC TravelOne",
+   "id": "C087"
+  },
+  {
+   "name": "SC Manhattan",
+   "id": "C086"
+  },
+  {
+   "name": "SC Super Value Titanium",
+   "id": "C085"
+  },
+  {
+   "name": "SC Ultimate",
+   "id": "C084"
+  },
+  {
+   "name": "AU Zenith+",
+   "id": "C083"
+  },
+  {
+   "name": "AU LIT",
+   "id": "C082"
+  },
+  {
+   "name": "AU Altura",
+   "id": "C081"
+  },
+  {
+   "name": "AU Altura Plus",
+   "id": "C080"
+  },
+  {
+   "name": "Bajaj Finserv RBL SuperCard (variant unspecified)",
+   "id": "C079"
+  },
+  {
+   "name": "RBL Icon",
+   "id": "C078"
+  },
+  {
+   "name": "RBL Fun+",
+   "id": "C077"
+  },
+  {
+   "name": "RBL ShopRite",
+   "id": "C076"
+  },
+  {
+   "name": "Yes Bank Ace",
+   "id": "C075"
+  },
+  {
+   "name": "YES Bank Elite+ (formerly Premia)",
+   "id": "C074"
+  },
+  {
+   "name": "YES Bank Marquee",
+   "id": "C073"
+  },
+  {
+   "name": "IndusInd Nexxt",
+   "id": "C072"
+  },
+  {
+   "name": "IndusInd Tiger",
+   "id": "C071"
+  },
+  {
+   "name": "IndusInd Pioneer Heritage",
+   "id": "C068"
+  },
+  {
+   "name": "IndusInd Legend",
+   "id": "C067"
+  },
+  {
+   "name": "IDFC First Wealth",
+   "id": "C066"
+  },
+  {
+   "name": "IDFC First SWYP",
+   "id": "C065"
+  },
+  {
+   "name": "IDFC First WOW",
+   "id": "C064"
+  },
+  {
+   "name": "IDFC First Millennia",
+   "id": "C063"
+  },
+  {
+   "name": "IDFC First Select",
+   "id": "C062"
+  },
+  {
+   "name": "IDFC First Classic",
+   "id": "C061"
+  },
+  {
+   "name": "Kotak WhiteReserve",
+   "id": "C059"
+  },
+  {
+   "name": "Kotak Royale Signature Credit Card",
+   "id": "C058"
+  },
+  {
+   "name": "Kotak 811 Dream Different Credit Card (RuPay UPI)",
+   "id": "C056"
+  },
+  {
+   "name": "Kotak Zen Signature Credit Card",
+   "id": "C055"
+  },
+  {
+   "name": "Kotak League Platinum",
+   "id": "C054"
+  },
+  {
+   "name": "Amex Platinum Card",
+   "id": "C050"
+  },
+  {
+   "name": "Samsung Axis Bank Signature Credit Card",
+   "id": "C049"
+  },
+  {
+   "name": "Axis Airtel",
+   "id": "C048"
+  },
+  {
+   "name": "Axis Indian Oil",
+   "id": "C046"
+  },
+  {
+   "name": "Axis Select",
+   "id": "C045"
+  },
+  {
+   "name": "Axis Privilege",
+   "id": "C044"
+  },
+  {
+   "name": "Axis Neo",
+   "id": "C043"
+  },
+  {
+   "name": "Axis MY Zone",
+   "id": "C042"
+  },
+  {
+   "name": "Axis Ace",
+   "id": "C041"
+  },
+  {
+   "name": "Axis Flipkart",
+   "id": "C040"
+  },
+  {
+   "name": "Axis Magnus",
+   "id": "C038"
+  },
+  {
+   "name": "ICICI HPCL Super Saver Credit Card",
+   "id": "C035"
+  },
+  {
+   "name": "ICICI Rubyx",
+   "id": "C032"
+  },
+  {
+   "name": "ICICI Coral",
+   "id": "C031"
+  },
+  {
+   "name": "ICICI Sapphiro",
+   "id": "C029"
+  },
+  {
+   "name": "SBI Doctor's Card",
+   "id": "C026"
+  },
+  {
+   "name": "SBI Card Pulse",
+   "id": "C025"
+  },
+  {
+   "name": "SBI Cashback",
+   "id": "C022"
+  },
+  {
+   "name": "SBI BPCL",
+   "id": "C021"
+  },
+  {
+   "name": "SBI Aurum",
+   "id": "C020"
+  },
+  {
+   "name": "SBI SimplySAVE",
+   "id": "C019"
+  },
+  {
+   "name": "SBI SimplyCLICK",
+   "id": "C018"
+  },
+  {
+   "name": "SBI Card Prime",
+   "id": "C017"
+  },
+  {
+   "name": "SBI Card Elite",
+   "id": "C016"
+  },
+  {
+   "name": "HDFC Paytm Credit Card",
+   "id": "C015"
+  },
+  {
+   "name": "HDFC Shoppers Stop",
+   "id": "C014"
+  },
+  {
+   "name": "HDFC IndianOil Credit Card",
+   "id": "C011"
+  },
+  {
+   "name": "HDFC Freedom",
+   "id": "C010"
+  },
+  {
+   "name": "HDFC Tata Neu Infinity",
+   "id": "C009"
+  },
+  {
+   "name": "HDFC Tata Neu Plus",
+   "id": "C008"
+  },
+  {
+   "name": "HDFC Swiggy Credit Card",
+   "id": "C007"
+  },
+  {
+   "name": "HDFC MoneyBack+",
+   "id": "C006"
+  },
+  {
+   "name": "HDFC Millennia",
+   "id": "C005"
+  },
+  {
+   "name": "HDFC Regalia Gold",
+   "id": "C004"
+  },
+  {
+   "name": "HDFC Diners Club Black",
+   "id": "C002"
+  },
+  {
+   "name": "HDFC Infinia",
+   "id": "C001"
+  }
+ ]
+}

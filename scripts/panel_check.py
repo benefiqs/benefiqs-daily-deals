@@ -32,6 +32,15 @@ for it in items:
     panel_network = it["networkList"][0] if len(it["networkList"]) == 1 and not bad_net else ""
     if len(it["networkList"]) > 1: notes.append("more than one network, panel network left blank")
     if not any(s.get("url") for s in it["sources"]): hold.append("no source link")
+    required = {"contentCode": "Content Code", "category": "Category", "appliesTo": "Applies to",
+                "validityStart": "Validity Start", "summary": "What is this", "rewardStructure": "Reward structure",
+                "proTip": "Pro tip", "importantNotes": "Important notes"}
+    missing = [label for k, label in required.items() if not (it.get(k) or "").strip()]
+    if not it["bankList"]: missing.append("Banks")
+    if len(it["steps"]) < 2: missing.append("How to avail (needs 2 or more steps)")
+    if not it.get("ongoing") is True and not (it.get("validityEnd") or "").strip(): missing.append("Validity End")
+    if it.get("type") == "DEAL" and it.get("ongoing"): missing.append("Validity End (a DEAL must have an end date)")
+    if missing: hold.append("missing sections: " + ", ".join(missing))
     if not it.get("imageUrl", "").startswith("https://"): hold.append("image URL is not a public https link")
     status = "SKIP" if skip else ("HOLD" if hold else "READY")
     out.append({"contentCode": it.get("contentCode"), "title": it["title"], "status": status,

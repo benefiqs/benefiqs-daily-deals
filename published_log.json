@@ -174,5 +174,38 @@
   "validityEnd": "2026-12-31",
   "batchSha256": "498c2b3ee51b751f04d23d1a6c9511cb9766f9f3422c40c241c2dc7844aca8ad",
   "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-20T11:10:19+00:00",
+  "contentCode": "HACK-ATLMAG27-01",
+  "type": "HACK",
+  "title": "Axis Atlas and Magnus 2027 Devaluation - Transfer Your Points NOW Before January Ratio Collapse",
+  "bank": "Axis Bank",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "e7186b095e7b1a4eef1a88678b23a2a4c2536eb56654344ded8aaeb6e200dcb0",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-20T11:10:19+00:00",
+  "contentCode": "HACK-SMBCAP-01",
+  "type": "HACK",
+  "title": "HDFC SmartBuy Monthly Cap Splitting Strategy",
+  "bank": "HDFC Bank",
+  "validityEnd": "Ongoing",
+  "batchSha256": "3a7e927f63995a4c74ea28a72d56bda7e452a4e40d76c79422c271d34ae19e5c",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-20T11:10:19+00:00",
+  "contentCode": "ICICI-AMZ-01",
+  "type": "DEAL",
+  "title": "ICICI Bank x Amazon - Up to Rs 12,000 Instant Discount on Credit Card EMI",
+  "bank": "ICICI Bank",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "4dff42cb226840bef2bc6bc9d3560b39cefada72d10f1a33d2a4fac73396d3b9",
+  "source": "Prem chat instruction 2026-12-20"
  }
 ]

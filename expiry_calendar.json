@@ -61,6 +61,12 @@
     "contentCode": "KOTAK-FIRST-01",
     "title": "Kotak Credit Card x Firstcry - Up to Rs 500 Instant Discount",
     "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "HACK-KOTAKEOSS-01",
+    "title": "Stack Kotak Visa Fashion Discounts with End-of-Season Sales for Up to 60% Total Savings",
+    "validityEnd": "Ongoing",
+    "note": "The hack's own notes say it works only while the Kotak Visa December offer (KOTAK-FASH-01, ends 2026-12-31) is active."
    }
   ]
  }

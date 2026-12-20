@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""Check parsed items against the admin panel pick-lists and the published log.
+Usage: python3 -I panel_check.py items.json config/panel_lists.json published_log.json [YYYY-MM-DD]
+Prints JSON: one entry per item with status READY, HOLD or SKIP and the reasons."""
+import sys, json, datetime
+
+def norm(s): return " ".join((s or "").lower().split())
+
+items = json.load(open(sys.argv[1])); lists = json.load(open(sys.argv[2]))
+log = json.load(open(sys.argv[3])) if len(sys.argv) > 3 else []
+today = sys.argv[4] if len(sys.argv) > 4 else datetime.date.today().isoformat()
+banks = {norm(b): b for b in lists["banks"]}
+cards = {norm(c["name"]): c for c in lists["cards"]}
+nets = {norm(n): n for n in lists["networks"]}
+done_codes = {e.get("contentCode") for e in log}
+done_titles = {norm(e.get("title")) for e in log}
+out = []
+for it in items:
+    hold, skip, notes = [], [], []
+    if it.get("contentCode") in done_codes or norm(it["title"]) in done_titles:
+        skip.append("already published (published_log.json)")
+    if not it.get("ongoing") and it.get("validityEnd", "") < today:
+        skip.append("validity ended " + it.get("validityEnd", ""))
+    bad_banks = [b for b in it["bankList"] if norm(b) not in banks]
+    if bad_banks: hold.append("bank not in panel list: " + ", ".join(bad_banks))
+    bad_cards = [c for c in it["appliesCardList"] if norm(c) not in cards]
+    if bad_cards: hold.append("card not in panel list: " + ", ".join(bad_cards))
+    bad_ex = [c for c in it["excludedCardList"] if norm(c) not in cards]
+    if bad_ex: hold.append("excluded card not in panel list: " + ", ".join(bad_ex))
+    bad_net = [n for n in it["networkList"] if norm(n) not in nets]
+    if bad_net: hold.append("network not in panel list: " + ", ".join(bad_net))
+    panel_network = it["networkList"][0] if len(it["networkList"]) == 1 and not bad_net else ""
+    if len(it["networkList"]) > 1: notes.append("more than one network, panel network left blank")
+    if not any(s.get("url") for s in it["sources"]): hold.append("no source link")
+    if not it.get("imageUrl", "").startswith("https://"): hold.append("image URL is not a public https link")
+    status = "SKIP" if skip else ("HOLD" if hold else "READY")
+    out.append({"contentCode": it.get("contentCode"), "title": it["title"], "status": status,
+                "reasons": skip + hold, "notes": notes, "panelNetwork": panel_network,
+                "panelBanks": [banks[norm(b)] for b in it["bankList"] if norm(b) in banks],
+                "panelCards": [cards[norm(c)]["name"] + " (" + cards[norm(c)]["id"] + ")" for c in it["appliesCardList"] if norm(c) in cards],
+                "panelExcluded": [cards[norm(c)]["name"] + " (" + cards[norm(c)]["id"] + ")" for c in it["excludedCardList"] if norm(c) in cards]})
+json.dump(out, sys.stdout, indent=1, ensure_ascii=False)

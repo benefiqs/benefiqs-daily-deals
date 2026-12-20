@@ -207,5 +207,38 @@
   "validityEnd": "2026-12-31",
   "batchSha256": "4dff42cb226840bef2bc6bc9d3560b39cefada72d10f1a33d2a4fac73396d3b9",
   "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-20T11:11:28+00:00",
+  "contentCode": "FED-BLINKIT-01",
+  "type": "DEAL",
+  "title": "Federal Bank x Blinkit - 10% Instant Discount on Groceries",
+  "bank": "Federal Bank",
+  "validityEnd": "2027-02-28",
+  "batchSha256": "ca6d6a30da0ab848290757b06e210de229b8c6c74161a8e4f2da0b260c5c7209",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-20T11:11:28+00:00",
+  "contentCode": "HACK-FLYBLUE-01",
+  "type": "HACK",
+  "title": "Flying Blue Promo Rewards - Discounted Business Class Awards to Europe via HDFC Points",
+  "bank": "HDFC Bank",
+  "validityEnd": "Ongoing",
+  "batchSha256": "8f078e7c22b1b90c52555942df0b48c0ca650bdd884dc15df78ad2df7584b602",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-20T11:11:28+00:00",
+  "contentCode": "HACK-AMEXMRCC-01",
+  "type": "HACK",
+  "title": "Amex MRCC 4-Spend Monthly Bonus - Earn 1,000 Extra MR Points Every Month",
+  "bank": "American Express",
+  "validityEnd": "Ongoing",
+  "batchSha256": "8f078e7c22b1b90c52555942df0b48c0ca650bdd884dc15df78ad2df7584b602",
+  "source": "Prem chat instruction 2026-12-20"
  }
 ]

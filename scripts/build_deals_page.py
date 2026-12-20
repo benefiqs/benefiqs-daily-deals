@@ -9,6 +9,8 @@ Writes into the PRIVATE repo benefiqs/benefiqs-deals-site (path in DEALS_SITE_RE
 Text comes from the docx unchanged. Only official sources are linked.
 Usage: python3 -I scripts/build_deals_page.py [YYYY-MM-DD]"""
 import json, subprocess, sys, os, shutil, html, datetime, glob, re, secrets
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import make_offer_image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 today = sys.argv[1] if len(sys.argv) > 1 else datetime.date.today().isoformat()
 AGG = {'credwiser.cc','cardinsider.com','paisabazaar.com','technofino.in','qubera.club','livefromalounge.com','cardwisehq.com',
@@ -20,7 +22,7 @@ log = json.load(open(os.path.join(ROOT, 'published_log.json')))
 SITE_REPO = os.environ.get('DEALS_SITE_REPO') or os.path.join(os.path.dirname(ROOT), 'benefiqs-deals-site')
 if not os.path.isdir(os.path.join(SITE_REPO, '.git')): sys.exit('DEALS_SITE_REPO not found: ' + SITE_REPO)
 site = os.path.join(SITE_REPO, 'public'); shutil.rmtree(site, ignore_errors=True); os.makedirs(site)
-shutil.copytree(os.path.join(ROOT, 'brand'), os.path.join(site, 'brand'))
+shutil.copytree(os.path.join(ROOT, 'brand'), os.path.join(site, 'brand'), ignore=shutil.ignore_patterns('fonts'))
 slug_path = os.path.join(SITE_REPO, 'deal_slugs.json')
 slugs = json.load(open(slug_path)) if os.path.exists(slug_path) else {}
 cache, items = {}, []
@@ -32,9 +34,7 @@ for e in log:
     it = next(x for x in cache[p] if x['contentCode'] == e['contentCode'])
     srcs = OVERRIDE_SOURCES.get(e['contentCode']) or it['sources']
     it['official'] = [s for s in srcs if s.get('url') and s['url'].split('/')[2].replace('www.', '') not in AGG]
-    imgs = glob.glob(os.path.join(ROOT, 'images', e['date'], e['contentCode'] + '_*.png'))
-    if imgs:
-        it['imgSrc'] = imgs[0]
+    it['imgSrc'] = 'draw'  # every page image is drawn with scripts/make_offer_image.py
     it['bankShow'] = e.get('bank') or ''
     it['ended'] = ended
     items.append(it)
@@ -104,7 +104,7 @@ for it in items:
     d = os.path.join(site, 'o', slugs[code]); os.makedirs(d)
     img = ''
     if it.get('imgSrc'):
-        shutil.copy(it['imgSrc'], os.path.join(d, 'offer.png'))
+        make_offer_image.make(it, os.path.join(d, 'offer.png'))
         img = '<div class="thumb' + (' dim' if it['ended'] else '') + '"><img src="offer.png" alt="" width="1200" height="628"></div>'
     end = 'Ended' if it['ended'] else ('Ongoing' if it['ongoing'] else 'Valid till ' + fmt(it.get('validityEnd')))
     url = f"{BASE}/o/{slugs[code]}/"

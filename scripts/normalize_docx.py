@@ -19,7 +19,9 @@ BANK_ALIASES = {"bank of baroda (bobcard)": "Bank of Baroda", "bobcard": "Bank o
                 "yes bank": "Yes Bank", "kotak mahindra bank": "Kotak Mahindra", "kotak": "Kotak Mahindra",
                 "indusind": "IndusInd Bank", "amex": "American Express", "hdfc": "HDFC Bank", "axis": "Axis Bank",
                 "icici": "ICICI Bank", "sbi": "SBI Card", "idfc first": "IDFC First Bank", "rbl": "RBL Bank",
-                "standard chartered bank": "Standard Chartered", "au small finance bank": "AU Small Finance"}
+                "standard chartered bank": "Standard Chartered", "au small finance bank": "AU Small Finance",
+                "hsbc india": "HSBC", "federal": "Federal Bank", "au bank": "AU Small Finance"}
+NET_ALIASES = {"american express": "Amex", "amex": "Amex", "visa": "Visa", "mastercard": "Mastercard", "rupay": "RuPay", "diners": "Diners", "diners club": "Diners"}
 items = json.loads(subprocess.check_output([sys.executable, "-I", __file__.replace("normalize_docx.py", "docx_to_json.py"), src]))
 changes = []
 def bank(v):
@@ -37,7 +39,7 @@ for it in items:
     code = it.get("contentCode", "")
     d.add_heading(f"[{it['type']}] {it['title']}", level=1)
     nets = it["networkList"]
-    net = nets[0] if len(nets) == 1 else ""
+    net = NET_ALIASES.get(nets[0].lower(), nets[0]) if len(nets) == 1 else ""
     if len(nets) > 1: changes.append(f"{code}: network '{it.get('network')}' -> blank")
     cards = it.get("appliesCards", "")
     if re.match(r"^\s*all\b", cards, re.I): changes.append(f"{code}: applies cards '{cards}' -> blank (bank-wide)"); cards = ""

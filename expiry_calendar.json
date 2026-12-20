@@ -63,10 +63,39 @@
     "validityEnd": "2026-12-31"
    },
    {
+    "contentCode": "HACK-ATLMAG27-01",
+    "title": "Axis Atlas and Magnus 2027 Devaluation - Transfer Your Points NOW Before January Ratio Collapse",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "ICICI-AMZ-01",
+    "title": "ICICI Bank x Amazon - Up to Rs 12,000 Instant Discount on Credit Card EMI",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "KOTAK-ZEPTO-01",
+    "title": "Kotak Credit Card x Zepto - 10% Instant Discount on Groceries",
+    "validityEnd": "2026-12-31"
+   },
+   {
     "contentCode": "HACK-KOTAKEOSS-01",
     "title": "Stack Kotak Visa Fashion Discounts with End-of-Season Sales for Up to 60% Total Savings",
     "validityEnd": "Ongoing",
     "note": "The hack's own notes say it works only while the Kotak Visa December offer (KOTAK-FASH-01, ends 2026-12-31) is active."
+   }
+  ],
+  "2027-03-01": [
+   {
+    "contentCode": "FED-BLINKIT-01",
+    "title": "Federal Bank x Blinkit - 10% Instant Discount on Groceries",
+    "validityEnd": "2027-02-28"
+   }
+  ],
+  "2027-04-01": [
+   {
+    "contentCode": "SBI-CLEARTAX-01",
+    "title": "SBI Card x ClearTax - 75% Off on All Tax Filing Plans",
+    "validityEnd": "2027-03-31"
    }
   ]
  }

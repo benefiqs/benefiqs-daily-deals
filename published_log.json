@@ -262,5 +262,27 @@
   "validityEnd": "Ongoing",
   "batchSha256": "dc22a57d3c342aa831da6946f24d8eab9d0880c734022130dea725c2a436af58",
   "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-20T11:12:13+00:00",
+  "contentCode": "KOTAK-ZEPTO-01",
+  "type": "DEAL",
+  "title": "Kotak Credit Card x Zepto - 10% Instant Discount on Groceries",
+  "bank": "Kotak Mahindra",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "498c2b3ee51b751f04d23d1a6c9511cb9766f9f3422c40c241c2dc7844aca8ad",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-20T11:12:13+00:00",
+  "contentCode": "HACK-AMEXVH-01",
+  "type": "HACK",
+  "title": "Amex MR Points: Improved Transfer Ratios to Virgin Atlantic & Hilton",
+  "bank": "American Express",
+  "validityEnd": "Ongoing",
+  "batchSha256": "498c2b3ee51b751f04d23d1a6c9511cb9766f9f3422c40c241c2dc7844aca8ad",
+  "source": "Prem chat instruction 2026-12-20"
  }
 ]

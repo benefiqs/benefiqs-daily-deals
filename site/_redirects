@@ -1,0 +1,3 @@
+/ https://benefiqs.com/ 302
+/deals https://benefiqs.com/ 302
+/deals/* https://benefiqs.com/ 302

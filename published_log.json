@@ -284,5 +284,16 @@
   "validityEnd": "Ongoing",
   "batchSha256": "498c2b3ee51b751f04d23d1a6c9511cb9766f9f3422c40c241c2dc7844aca8ad",
   "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-20T11:22:29+00:00",
+  "contentCode": "AMEX-APPLE-01",
+  "type": "DEAL",
+  "title": "Amex x Apple Products - Up to Rs 15,000 Instant Cashback on MacBook iPhone and iPad",
+  "bank": "American Express",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "b0179f505f3ed2d557720eb74d415b61933336c6c4a2b2c42db3bbeeeb1fe556",
+  "source": "verified 2026-12-20 against https://www.americanexpress.com/en-in/benefits/amex-offers/offers/gold-card/retail.apple0.html"
  }
 ]

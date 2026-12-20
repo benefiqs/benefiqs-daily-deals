@@ -1,0 +1,67 @@
+{
+ "_note": "Deactivate on this date (the day after Validity End). Ongoing items are not listed. Built from published_log.json by the publish and expiry tasks.",
+ "deactivate": {
+  "2027-01-01": [
+   {
+    "contentCode": "BOB-SMSNG-01",
+    "title": "BOBCARD x Samsung - Up to 27.5% Instant Cashback on EMI",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "AXIS-TCLIQ-01",
+    "title": "Axis Bank x Tata CLiQ - 12% Instant Discount up to Rs 1,500 on EMI",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "HACK-IDFCWKND-01",
+    "title": "IDFC First Bank Weekend Food and Grocery Hack - Save Rs 1,200+ Monthly by Stacking Offers on Swiggy, Zepto, Blinkit and Zomato",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "YES-SPD-01",
+    "title": "Yes Bank Credit Cards Spend-Based Offers - Up to 3,000 Bonus Yes Rewardz Points",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "KOTAK-FASH-01",
+    "title": "Kotak Visa Credit Cards December Fashion Bundle - Lifestyle 15% Off Sephora 10% Off Ajio Luxe 10% Off",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "INDUS-PAYTM-01",
+    "title": "IndusInd x Paytm Bills and Recharges - Flat Rs 50 Instant Discount",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "FED-WKND-01",
+    "title": "Federal Bank Weekend Deals - 10% Off on Swiggy, BookMyShow and Zepto",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "AXIS-AJIO-01",
+    "title": "Axis Bank x Ajio - Flat 20% Off on Orders Above Rs 999",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "KOTAK-TAX-01",
+    "title": "Kotak Credit Card x Income Tax - Flat Rs 500 Cashback",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "INDUS-MMT-01",
+    "title": "IndusInd Bank x MakeMyTrip - Up to 35% Instant Discount on Flights and Hotels",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "HDFC-SOTC-01",
+    "title": "HDFC Bank x SOTC - Up to Rs 12,000 Off on Travel Packages",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "KOTAK-FIRST-01",
+    "title": "Kotak Credit Card x Firstcry - Up to Rs 500 Instant Discount",
+    "validityEnd": "2026-12-31"
+   }
+  ]
+ }
+}

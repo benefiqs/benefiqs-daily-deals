@@ -86,5 +86,93 @@
   "validityEnd": "Ongoing",
   "batchSha256": "8a6301284b967561743e0452b4667a1a974a94a0076525082bfbe70d532fcc89",
   "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-20T10:52:45+00:00",
+  "contentCode": "INDUS-PAYTM-01",
+  "type": "DEAL",
+  "title": "IndusInd x Paytm Bills and Recharges - Flat Rs 50 Instant Discount",
+  "bank": "IndusInd Bank",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "e7186b095e7b1a4eef1a88678b23a2a4c2536eb56654344ded8aaeb6e200dcb0",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-20T10:52:45+00:00",
+  "contentCode": "FED-WKND-01",
+  "type": "DEAL",
+  "title": "Federal Bank Weekend Deals - 10% Off on Swiggy, BookMyShow and Zepto",
+  "bank": "Federal Bank",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "3a7e927f63995a4c74ea28a72d56bda7e452a4e40d76c79422c271d34ae19e5c",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-20T10:52:45+00:00",
+  "contentCode": "AXIS-AJIO-01",
+  "type": "DEAL",
+  "title": "Axis Bank x Ajio - Flat 20% Off on Orders Above Rs 999",
+  "bank": "Axis Bank",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "3a7e927f63995a4c74ea28a72d56bda7e452a4e40d76c79422c271d34ae19e5c",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-20T10:52:45+00:00",
+  "contentCode": "HACK-SBIFUEL-01",
+  "type": "HACK",
+  "title": "SBI Card's New 1% Fuel Surcharge - How to Dodge It Completely",
+  "bank": "SBI Card",
+  "validityEnd": "Ongoing",
+  "batchSha256": "ea96c3b023833fc4a3795c8395244822b8b48551143dd916395ba38ce7ab9c92",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-20T10:52:45+00:00",
+  "contentCode": "KOTAK-TAX-01",
+  "type": "DEAL",
+  "title": "Kotak Credit Card x Income Tax - Flat Rs 500 Cashback",
+  "bank": "Kotak Mahindra",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "ca6d6a30da0ab848290757b06e210de229b8c6c74161a8e4f2da0b260c5c7209",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-20T10:52:45+00:00",
+  "contentCode": "INDUS-MMT-01",
+  "type": "DEAL",
+  "title": "IndusInd Bank x MakeMyTrip - Up to 35% Instant Discount on Flights and Hotels",
+  "bank": "IndusInd Bank",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "8f078e7c22b1b90c52555942df0b48c0ca650bdd884dc15df78ad2df7584b602",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-20T10:52:45+00:00",
+  "contentCode": "HDFC-SOTC-01",
+  "type": "DEAL",
+  "title": "HDFC Bank x SOTC - Up to Rs 12,000 Off on Travel Packages",
+  "bank": "HDFC Bank",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "498c2b3ee51b751f04d23d1a6c9511cb9766f9f3422c40c241c2dc7844aca8ad",
+  "source": "Prem chat instruction 2026-12-20"
+ },
+ {
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-20T10:52:45+00:00",
+  "contentCode": "KOTAK-FIRST-01",
+  "type": "DEAL",
+  "title": "Kotak Credit Card x Firstcry - Up to Rs 500 Instant Discount",
+  "bank": "Kotak Mahindra",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "498c2b3ee51b751f04d23d1a6c9511cb9766f9f3422c40c241c2dc7844aca8ad",
+  "source": "Prem chat instruction 2026-12-20"
  }
 ]

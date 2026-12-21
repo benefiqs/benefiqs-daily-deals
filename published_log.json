@@ -315,5 +315,15 @@
   "bank": "ICICI Bank",
   "validityEnd": "2026-12-31",
   "batchSha256": "0c5a4400f762a06cdcc6561d63c9ca90e40bbc1ebcd629ae71aa919581d855a3"
+ },
+ {
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-21T07:21:13+00:00",
+  "contentCode": "HSBC-HUDLE-01",
+  "type": "DEAL",
+  "title": "HSBC x Hudle - 10% Off Court Bookings and a Free Monthly Slot",
+  "bank": "HSBC",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "0c5a4400f762a06cdcc6561d63c9ca90e40bbc1ebcd629ae71aa919581d855a3"
  }
 ]

@@ -295,5 +295,15 @@
   "validityEnd": "2026-12-31",
   "batchSha256": "b0179f505f3ed2d557720eb74d415b61933336c6c4a2b2c42db3bbeeeb1fe556",
   "source": "verified 2026-12-20 against https://www.americanexpress.com/en-in/benefits/amex-offers/offers/gold-card/retail.apple0.html"
+ },
+ {
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-21T07:20:11+00:00",
+  "contentCode": "HACK-KOTAKRDM-01",
+  "type": "HACK",
+  "title": "Kotak Rs 99 Redemption Fee - Redeem Points Free Before 10 January 2027",
+  "bank": "Kotak Mahindra",
+  "validityEnd": "2027-01-09",
+  "batchSha256": "0c5a4400f762a06cdcc6561d63c9ca90e40bbc1ebcd629ae71aa919581d855a3"
  }
 ]

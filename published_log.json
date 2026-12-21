@@ -305,5 +305,15 @@
   "bank": "Kotak Mahindra",
   "validityEnd": "2027-01-09",
   "batchSha256": "0c5a4400f762a06cdcc6561d63c9ca90e40bbc1ebcd629ae71aa919581d855a3"
+ },
+ {
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-21T07:20:46+00:00",
+  "contentCode": "ICICI-IXIGO-01",
+  "type": "DEAL",
+  "title": "ICICI x ixigo - 12% Off Flights on Credit Card EMI Up to Rs 7,500",
+  "bank": "ICICI Bank",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "0c5a4400f762a06cdcc6561d63c9ca90e40bbc1ebcd629ae71aa919581d855a3"
  }
 ]

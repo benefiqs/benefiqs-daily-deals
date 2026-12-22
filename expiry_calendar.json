@@ -78,15 +78,32 @@
     "validityEnd": "2026-12-31"
    },
    {
+    "contentCode": "AMEX-APPLE-01",
+    "title": "Amex x Apple Products - Up to Rs 15,000 Instant Cashback on MacBook iPhone and iPad",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "ICICI-IXIGO-01",
+    "title": "ICICI x ixigo - 12% Off Flights on Credit Card EMI Up to Rs 7,500",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "HSBC-HUDLE-01",
+    "title": "HSBC x Hudle - 10% Off Court Bookings and a Free Monthly Slot",
+    "validityEnd": "2026-12-31"
+   },
+   {
     "contentCode": "HACK-KOTAKEOSS-01",
     "title": "Stack Kotak Visa Fashion Discounts with End-of-Season Sales for Up to 60% Total Savings",
     "validityEnd": "Ongoing",
     "note": "The hack's own notes say it works only while the Kotak Visa December offer (KOTAK-FASH-01, ends 2026-12-31) is active."
-   },
+   }
+  ],
+  "2027-01-10": [
    {
-    "contentCode": "AMEX-APPLE-01",
-    "title": "Amex x Apple Products - Up to Rs 15,000 Instant Cashback on MacBook iPhone and iPad",
-    "validityEnd": "2026-12-31"
+    "contentCode": "HACK-KOTAKRDM-01",
+    "title": "Kotak Rs 99 Redemption Fee - Redeem Points Free Before 10 January 2027",
+    "validityEnd": "2027-01-09"
    }
   ],
   "2027-03-01": [

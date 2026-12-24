@@ -325,5 +325,15 @@
   "bank": "HSBC",
   "validityEnd": "2026-12-31",
   "batchSha256": "0c5a4400f762a06cdcc6561d63c9ca90e40bbc1ebcd629ae71aa919581d855a3"
+ },
+ {
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-24T07:47:46+00:00",
+  "contentCode": "AXIS-ULADDER-01",
+  "type": "DEAL",
+  "title": "Axis x Urban Ladder - Extra 10% Off on Furniture Orders Above Rs 5,000",
+  "bank": "Axis Bank",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "51bbe96839e877f506583fe81747b1fd7a6702285cf0fd5437b2b4ac4c3caae1"
  }
 ]

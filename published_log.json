@@ -345,5 +345,15 @@
   "bank": "Axis Bank",
   "validityEnd": "2026-12-31",
   "batchSha256": "51bbe96839e877f506583fe81747b1fd7a6702285cf0fd5437b2b4ac4c3caae1"
+ },
+ {
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-24T07:48:52+00:00",
+  "contentCode": "HSBC-PAYTM-01",
+  "type": "DEAL",
+  "title": "HSBC RuPay x Paytm - 5% Off Bills and Recharges Up to Rs 150",
+  "bank": "HSBC",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "51bbe96839e877f506583fe81747b1fd7a6702285cf0fd5437b2b4ac4c3caae1"
  }
 ]

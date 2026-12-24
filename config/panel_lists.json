@@ -1,5 +1,5 @@
 {
- "_source": "admin.benefiqs.com Deals & Hacks form pick-lists, read 2026-12-20. The publisher refreshes this file on each run.",
+ "_source": "admin.benefiqs.com Deals & Hacks form pick-lists, read 2026-12-24. The publisher refreshes this file on each run.",
  "banks": [
   "CRED (IDFC First)",
   "Kiwi (Yes Bank)",
@@ -31,7 +31,239 @@
  ],
  "cards": [
   {
-   "name": "IndusInd Bank Platinum Aura Edge Credit Card",
+   "name": "IndusInd Bank Platinum Aura Edge Credit Card (Mastercard)",
+   "id": "C215"
+  },
+  {
+   "name": "ICICI Bank Platinum Chip Credit Card (Mastercard)",
+   "id": "C214"
+  },
+  {
+   "name": "IndianOil RBL Bank XTRA Credit Card (RuPay)",
+   "id": "C213"
+  },
+  {
+   "name": "ixigo AU Credit Card (Visa)",
+   "id": "C212"
+  },
+  {
+   "name": "MakeMyTrip ICICI Bank Credit Card (RuPay)",
+   "id": "C211"
+  },
+  {
+   "name": "IRCTC SBI Card (RuPay)",
+   "id": "C210"
+  },
+  {
+   "name": "IndiGo IDFC FIRST Dual Credit Card (RuPay)",
+   "id": "C209"
+  },
+  {
+   "name": "KrisFlyer SBI Card (Visa)",
+   "id": "C208"
+  },
+  {
+   "name": "SBI Card MILES PRIME (RuPay)",
+   "id": "C207"
+  },
+  {
+   "name": "Titan SBI Card (RuPay)",
+   "id": "C206"
+  },
+  {
+   "name": "Axis Bank Horizon Credit Card (Mastercard)",
+   "id": "C205"
+  },
+  {
+   "name": "Eternal SBI Card (RuPay)",
+   "id": "C204"
+  },
+  {
+   "name": "Tata Neu Plus SBI Card (RuPay)",
+   "id": "C203"
+  },
+  {
+   "name": "Tata Neu Infinity SBI Card (RuPay)",
+   "id": "C202"
+  },
+  {
+   "name": "Flipkart SBI Credit Card (Mastercard)",
+   "id": "C201"
+  },
+  {
+   "name": "IDFC FIRST Ashva (RuPay)",
+   "id": "C224"
+  },
+  {
+   "name": "IDFC FIRST Mayura (RuPay)",
+   "id": "C223"
+  },
+  {
+   "name": "IndiGo Kotak Premium Credit Card (RuPay)",
+   "id": "C200"
+  },
+  {
+   "name": "IndiGo Kotak Credit Card (RuPay)",
+   "id": "C199"
+  },
+  {
+   "name": "IndianOil Kotak Credit Card (RuPay)",
+   "id": "C198"
+  },
+  {
+   "name": "Kotak Cashback+ Credit Card (RuPay)",
+   "id": "C197"
+  },
+  {
+   "name": "RBL World Safari Credit Card (Mastercard)",
+   "id": "C196"
+  },
+  {
+   "name": "Axis Atlas Credit Card (Mastercard)",
+   "id": "C195"
+  },
+  {
+   "name": "Axis Bank Olympus Credit Card (Mastercard)",
+   "id": "C194"
+  },
+  {
+   "name": "IndusInd EazyDiner Platinum (RuPay)",
+   "id": "C193"
+  },
+  {
+   "name": "HDFC Pixel Play (RuPay)",
+   "id": "C192"
+  },
+  {
+   "name": "SBI Card Miles Elite (RuPay)",
+   "id": "C191"
+  },
+  {
+   "name": "PhonePe SBI Card SELECT BLACK (RuPay)",
+   "id": "C222"
+  },
+  {
+   "name": "BOB Eterna (RuPay)",
+   "id": "C190"
+  },
+  {
+   "name": "AU Zenith+ (RuPay)",
+   "id": "C189"
+  },
+  {
+   "name": "Bajaj Finserv RBL SuperCard (variant unspecified) (Mastercard)",
+   "id": "C188"
+  },
+  {
+   "name": "RBL ShopRite (RuPay)",
+   "id": "C187"
+  },
+  {
+   "name": "RBL ShopRite (Visa)",
+   "id": "C186"
+  },
+  {
+   "name": "YES Bank Elite+ (formerly Premia) (RuPay)",
+   "id": "C185"
+  },
+  {
+   "name": "YES Bank Marquee (RuPay)",
+   "id": "C184"
+  },
+  {
+   "name": "IndusInd Pioneer Heritage (Mastercard)",
+   "id": "C183"
+  },
+  {
+   "name": "IDFC First Wealth (RuPay)",
+   "id": "C221"
+  },
+  {
+   "name": "IDFC First WOW (RuPay)",
+   "id": "C182"
+  },
+  {
+   "name": "IDFC First Millennia (RuPay)",
+   "id": "C220"
+  },
+  {
+   "name": "IDFC First Select (RuPay)",
+   "id": "C219"
+  },
+  {
+   "name": "IDFC First Classic (RuPay)",
+   "id": "C218"
+  },
+  {
+   "name": "Kotak WhiteReserve (RuPay)",
+   "id": "C181"
+  },
+  {
+   "name": "Axis Indian Oil (Visa)",
+   "id": "C180"
+  },
+  {
+   "name": "Axis Neo (RuPay)",
+   "id": "C217"
+  },
+  {
+   "name": "Axis MY Zone (RuPay)",
+   "id": "C216"
+  },
+  {
+   "name": "Axis Magnus (RuPay)",
+   "id": "C179"
+  },
+  {
+   "name": "ICICI HPCL Super Saver Credit Card (Amex)",
+   "id": "C178"
+  },
+  {
+   "name": "ICICI Rubyx (RuPay)",
+   "id": "C177"
+  },
+  {
+   "name": "ICICI Rubyx (Visa)",
+   "id": "C176"
+  },
+  {
+   "name": "ICICI Rubyx (Amex)",
+   "id": "C175"
+  },
+  {
+   "name": "ICICI Sapphiro (RuPay)",
+   "id": "C174"
+  },
+  {
+   "name": "ICICI Sapphiro (Visa)",
+   "id": "C173"
+  },
+  {
+   "name": "ICICI Sapphiro (Amex)",
+   "id": "C172"
+  },
+  {
+   "name": "HDFC IndianOil Credit Card (RuPay)",
+   "id": "C171"
+  },
+  {
+   "name": "HDFC Freedom (Visa)",
+   "id": "C170"
+  },
+  {
+   "name": "HDFC Tata Neu Infinity (Visa)",
+   "id": "C169"
+  },
+  {
+   "name": "HDFC Tata Neu Plus (Visa)",
+   "id": "C168"
+  },
+  {
+   "name": "HDFC MoneyBack+ (RuPay)",
+   "id": "C167"
+  },
+  {
+   "name": "IndusInd Bank Platinum Aura Edge Credit Card (Visa)",
    "id": "C166"
   },
   {
@@ -43,7 +275,7 @@
    "id": "C164"
   },
   {
-   "name": "ICICI Bank Platinum Chip Credit Card",
+   "name": "ICICI Bank Platinum Chip Credit Card (Visa)",
    "id": "C163"
   },
   {
@@ -51,15 +283,15 @@
    "id": "C162"
   },
   {
-   "name": "IndianOil RBL Bank XTRA Credit Card",
+   "name": "IndianOil RBL Bank XTRA Credit Card (Mastercard)",
    "id": "C161"
   },
   {
-   "name": "ixigo AU Credit Card",
+   "name": "ixigo AU Credit Card (RuPay)",
    "id": "C160"
   },
   {
-   "name": "MakeMyTrip ICICI Bank Credit Card",
+   "name": "MakeMyTrip ICICI Bank Credit Card (Mastercard)",
    "id": "C159"
   },
   {
@@ -67,7 +299,7 @@
    "id": "C158"
   },
   {
-   "name": "IRCTC SBI Card",
+   "name": "IRCTC SBI Card (Visa)",
    "id": "C157"
   },
   {
@@ -75,19 +307,19 @@
    "id": "C156"
   },
   {
-   "name": "IndiGo IDFC FIRST Dual Credit Card",
+   "name": "IndiGo IDFC FIRST Dual Credit Card (Mastercard)",
    "id": "C155"
   },
   {
-   "name": "KrisFlyer SBI Card",
+   "name": "KrisFlyer SBI Card (Mastercard)",
    "id": "C154"
   },
   {
-   "name": "SBI Card MILES PRIME",
+   "name": "SBI Card MILES PRIME (Mastercard)",
    "id": "C153"
   },
   {
-   "name": "Titan SBI Card",
+   "name": "Titan SBI Card (Visa)",
    "id": "C152"
   },
   {
@@ -95,7 +327,7 @@
    "id": "C150"
   },
   {
-   "name": "Axis Bank Horizon Credit Card",
+   "name": "Axis Bank Horizon Credit Card (Visa)",
    "id": "C117"
   },
   {
@@ -107,19 +339,19 @@
    "id": "C149"
   },
   {
-   "name": "Eternal SBI Card",
+   "name": "Eternal SBI Card (Mastercard)",
    "id": "C148"
   },
   {
-   "name": "Tata Neu Plus SBI Card",
+   "name": "Tata Neu Plus SBI Card (Visa)",
    "id": "C147"
   },
   {
-   "name": "Tata Neu Infinity SBI Card",
+   "name": "Tata Neu Infinity SBI Card (Visa)",
    "id": "C146"
   },
   {
-   "name": "Flipkart SBI Credit Card",
+   "name": "Flipkart SBI Credit Card (Visa)",
    "id": "C145"
   },
   {
@@ -131,11 +363,11 @@
    "id": "C143"
   },
   {
-   "name": "IDFC FIRST Ashva",
+   "name": "IDFC FIRST Ashva (Visa)",
    "id": "C142"
   },
   {
-   "name": "IDFC FIRST Mayura",
+   "name": "IDFC FIRST Mayura (Visa)",
    "id": "C141"
   },
   {
@@ -143,23 +375,23 @@
    "id": "C140"
   },
   {
-   "name": "IndiGo Kotak Premium Credit Card",
+   "name": "IndiGo Kotak Premium Credit Card (Visa)",
    "id": "C139"
   },
   {
-   "name": "IndiGo Kotak Credit Card",
+   "name": "IndiGo Kotak Credit Card (Visa)",
    "id": "C138"
   },
   {
-   "name": "IndianOil Kotak Credit Card",
+   "name": "IndianOil Kotak Credit Card (Visa)",
    "id": "C137"
   },
   {
-   "name": "Kotak Cashback+ Credit Card",
+   "name": "Kotak Cashback+ Credit Card (Visa)",
    "id": "C136"
   },
   {
-   "name": "RBL World Safari Credit Card",
+   "name": "RBL World Safari Credit Card (Visa)",
    "id": "C135"
   },
   {
@@ -183,7 +415,7 @@
    "id": "C130"
   },
   {
-   "name": "Axis Atlas Credit Card",
+   "name": "Axis Atlas Credit Card (Visa)",
    "id": "C129"
   },
   {
@@ -195,19 +427,19 @@
    "id": "C127"
   },
   {
-   "name": "Axis Bank Olympus Credit Card",
+   "name": "Axis Bank Olympus Credit Card (Visa)",
    "id": "C126"
   },
   {
-   "name": "IndusInd EazyDiner Platinum",
+   "name": "IndusInd EazyDiner Platinum (Visa)",
    "id": "C125"
   },
   {
-   "name": "HDFC Pixel Play",
+   "name": "HDFC Pixel Play (Visa)",
    "id": "C123"
   },
   {
-   "name": "SBI Card Miles Elite",
+   "name": "SBI Card Miles Elite (Mastercard)",
    "id": "C118"
   },
   {
@@ -231,7 +463,7 @@
    "id": "C105"
   },
   {
-   "name": "PhonePe SBI Card SELECT BLACK",
+   "name": "PhonePe SBI Card SELECT BLACK (Visa)",
    "id": "C102"
   },
   {
@@ -259,7 +491,7 @@
    "id": "C093"
   },
   {
-   "name": "BOB Eterna",
+   "name": "BOB Eterna (Visa)",
    "id": "C090"
   },
   {
@@ -283,7 +515,7 @@
    "id": "C084"
   },
   {
-   "name": "AU Zenith+",
+   "name": "AU Zenith+ (Visa)",
    "id": "C083"
   },
   {
@@ -299,7 +531,7 @@
    "id": "C080"
   },
   {
-   "name": "Bajaj Finserv RBL SuperCard (variant unspecified)",
+   "name": "Bajaj Finserv RBL SuperCard (variant unspecified) (Visa)",
    "id": "C079"
   },
   {
@@ -311,7 +543,7 @@
    "id": "C077"
   },
   {
-   "name": "RBL ShopRite",
+   "name": "RBL ShopRite (Mastercard)",
    "id": "C076"
   },
   {
@@ -319,11 +551,11 @@
    "id": "C075"
   },
   {
-   "name": "YES Bank Elite+ (formerly Premia)",
+   "name": "YES Bank Elite+ (formerly Premia) (Visa)",
    "id": "C074"
   },
   {
-   "name": "YES Bank Marquee",
+   "name": "YES Bank Marquee (Visa)",
    "id": "C073"
   },
   {
@@ -335,7 +567,7 @@
    "id": "C071"
   },
   {
-   "name": "IndusInd Pioneer Heritage",
+   "name": "IndusInd Pioneer Heritage (Visa)",
    "id": "C068"
   },
   {
@@ -343,7 +575,7 @@
    "id": "C067"
   },
   {
-   "name": "IDFC First Wealth",
+   "name": "IDFC First Wealth (Visa)",
    "id": "C066"
   },
   {
@@ -351,23 +583,23 @@
    "id": "C065"
   },
   {
-   "name": "IDFC First WOW",
+   "name": "IDFC First WOW (Visa)",
    "id": "C064"
   },
   {
-   "name": "IDFC First Millennia",
+   "name": "IDFC First Millennia (Visa)",
    "id": "C063"
   },
   {
-   "name": "IDFC First Select",
+   "name": "IDFC First Select (Visa)",
    "id": "C062"
   },
   {
-   "name": "IDFC First Classic",
+   "name": "IDFC First Classic (Visa)",
    "id": "C061"
   },
   {
-   "name": "Kotak WhiteReserve",
+   "name": "Kotak WhiteReserve (Visa)",
    "id": "C059"
   },
   {
@@ -399,7 +631,7 @@
    "id": "C048"
   },
   {
-   "name": "Axis Indian Oil",
+   "name": "Axis Indian Oil (RuPay)",
    "id": "C046"
   },
   {
@@ -411,11 +643,11 @@
    "id": "C044"
   },
   {
-   "name": "Axis Neo",
+   "name": "Axis Neo (Mastercard)",
    "id": "C043"
   },
   {
-   "name": "Axis MY Zone",
+   "name": "Axis MY Zone (Visa)",
    "id": "C042"
   },
   {
@@ -427,15 +659,15 @@
    "id": "C040"
   },
   {
-   "name": "Axis Magnus",
+   "name": "Axis Magnus (Visa)",
    "id": "C038"
   },
   {
-   "name": "ICICI HPCL Super Saver Credit Card",
+   "name": "ICICI HPCL Super Saver Credit Card (RuPay)",
    "id": "C035"
   },
   {
-   "name": "ICICI Rubyx",
+   "name": "ICICI Rubyx (Mastercard)",
    "id": "C032"
   },
   {
@@ -443,7 +675,7 @@
    "id": "C031"
   },
   {
-   "name": "ICICI Sapphiro",
+   "name": "ICICI Sapphiro (Mastercard)",
    "id": "C029"
   },
   {
@@ -491,19 +723,19 @@
    "id": "C014"
   },
   {
-   "name": "HDFC IndianOil Credit Card",
+   "name": "HDFC IndianOil Credit Card (Mastercard)",
    "id": "C011"
   },
   {
-   "name": "HDFC Freedom",
+   "name": "HDFC Freedom (RuPay)",
    "id": "C010"
   },
   {
-   "name": "HDFC Tata Neu Infinity",
+   "name": "HDFC Tata Neu Infinity (RuPay)",
    "id": "C009"
   },
   {
-   "name": "HDFC Tata Neu Plus",
+   "name": "HDFC Tata Neu Plus (RuPay)",
    "id": "C008"
   },
   {
@@ -511,7 +743,7 @@
    "id": "C007"
   },
   {
-   "name": "HDFC MoneyBack+",
+   "name": "HDFC MoneyBack+ (Visa)",
    "id": "C006"
   },
   {

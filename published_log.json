@@ -375,5 +375,15 @@
   "bank": "Axis Bank",
   "validityEnd": "2026-12-31",
   "batchSha256": "67204dbf987e0568f4a32025fede5785802f67ec8898348becc46197788399cc"
+ },
+ {
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-24T07:50:05+00:00",
+  "contentCode": "HACK-KOTAKTOLL-01",
+  "type": "HACK",
+  "title": "Kotak Rail and Toll Fee - Keep Each Under Rs 25,000 a Cycle From 10 January",
+  "bank": "Kotak Mahindra",
+  "validityEnd": null,
+  "batchSha256": "67204dbf987e0568f4a32025fede5785802f67ec8898348becc46197788399cc"
  }
 ]

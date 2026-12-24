@@ -365,5 +365,15 @@
   "bank": "SBI Card",
   "validityEnd": "2026-12-31",
   "batchSha256": "67204dbf987e0568f4a32025fede5785802f67ec8898348becc46197788399cc"
+ },
+ {
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-24T07:49:42+00:00",
+  "contentCode": "AXIS-NETMEDS-01",
+  "type": "DEAL",
+  "title": "Axis x Netmeds - Extra 8% Off Prescription Medicines on Visa Credit Cards",
+  "bank": "Axis Bank",
+  "validityEnd": "2026-12-31",
+  "batchSha256": "67204dbf987e0568f4a32025fede5785802f67ec8898348becc46197788399cc"
  }
 ]

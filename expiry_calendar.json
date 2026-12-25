@@ -93,6 +93,31 @@
     "validityEnd": "2026-12-31"
    },
    {
+    "contentCode": "AXIS-ULADDER-01",
+    "title": "Axis x Urban Ladder - Extra 10% Off on Furniture Orders Above Rs 5,000",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "AXIS-LENOVO-01",
+    "title": "Axis x Lenovo - Up to Rs 5,000 Off on Laptops and PCs",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "HSBC-PAYTM-01",
+    "title": "HSBC RuPay x Paytm - 5% Off Bills and Recharges Up to Rs 150",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "SBI-HERO-01",
+    "title": "SBI Card x Hero MotoCorp - Up to 7.5% Instant Discount on Two-Wheeler EMI",
+    "validityEnd": "2026-12-31"
+   },
+   {
+    "contentCode": "AXIS-NETMEDS-01",
+    "title": "Axis x Netmeds - Extra 8% Off Prescription Medicines on Visa Credit Cards",
+    "validityEnd": "2026-12-31"
+   },
+   {
     "contentCode": "HACK-KOTAKEOSS-01",
     "title": "Stack Kotak Visa Fashion Discounts with End-of-Season Sales for Up to 60% Total Savings",
     "validityEnd": "Ongoing",

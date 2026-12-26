@@ -445,5 +445,15 @@
   "bank": "Bank of Baroda",
   "validityEnd": "2027-01-03",
   "batchSha256": "7bbcaf34c219fb90b3e2a55c03f0a96bc550dc3a0edff3f4d1e4a14af2798bba"
+ },
+ {
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-26T11:25:20+00:00",
+  "contentCode": "HACK-KOTAKWAIV-01",
+  "type": "HACK",
+  "title": "Kotak Fee Waiver Shrinks From 10 January - Recount Your Spend Without Rent and Bills",
+  "bank": "Kotak Mahindra",
+  "validityEnd": null,
+  "batchSha256": "7bbcaf34c219fb90b3e2a55c03f0a96bc550dc3a0edff3f4d1e4a14af2798bba"
  }
 ]

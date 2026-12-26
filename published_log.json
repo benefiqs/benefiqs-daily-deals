@@ -435,5 +435,15 @@
   "bank": "IndusInd Bank",
   "validityEnd": "2027-01-31",
   "batchSha256": "7bbcaf34c219fb90b3e2a55c03f0a96bc550dc3a0edff3f4d1e4a14af2798bba"
+ },
+ {
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-26T11:24:35+00:00",
+  "contentCode": "BOB-AJIO-01",
+  "type": "DEAL",
+  "title": "BOBCARD x Ajio - 10% Instant Discount Up to Rs 1,000",
+  "bank": "Bank of Baroda",
+  "validityEnd": "2027-01-03",
+  "batchSha256": "7bbcaf34c219fb90b3e2a55c03f0a96bc550dc3a0edff3f4d1e4a14af2798bba"
  }
 ]

@@ -405,5 +405,15 @@
   "bank": "Federal Bank",
   "validityEnd": "2027-01-01",
   "batchSha256": "8ec6c7e0a7a5f88863c9708092398ab0111eb6d65cc6bc8aedc2a18ae3db4c5e"
+ },
+ {
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-26T07:24:03+00:00",
+  "contentCode": "HACK-RBIFRAUD-01",
+  "type": "HACK",
+  "title": "RBI Card Fraud Rules From 1 January - Report Within 5 Days and Keep Email Alerts On",
+  "bank": "HDFC Bank, ICICI Bank, Axis Bank, Kotak Mahindra, IndusInd Bank, IDFC First Bank, Yes Bank, RBL Bank, AU Small Finance, Standard Chartered, HSBC, Bank of Baroda, Federal Bank, American Express",
+  "validityEnd": null,
+  "batchSha256": "8ec6c7e0a7a5f88863c9708092398ab0111eb6d65cc6bc8aedc2a18ae3db4c5e"
  }
 ]

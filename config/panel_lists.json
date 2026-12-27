@@ -1,5 +1,6 @@
 {
  "_source": "admin.benefiqs.com Deals & Hacks form pick-lists, read 2026-12-27 (449 cards, identical to CARD_MASTER in benefiqs_template_v9.46_26Dec26.xlsx). The publisher refreshes this file on each run.",
+ "minCards": 449,
  "banks": [
   "Union Bank of India",
   "Punjab National Bank",
@@ -39,1799 +40,2248 @@
  "cards": [
   {
    "name": "Union Bank Visa Signature Credit Card",
-   "id": "C490"
+   "id": "C490",
+   "bank": "Union Bank of India"
   },
   {
    "name": "Union Bank HPCL Uni Carbon Credit Card",
-   "id": "C489"
+   "id": "C489",
+   "bank": "Union Bank of India"
   },
   {
    "name": "Union Bank Unicorn RuPay Credit Card",
-   "id": "C488"
+   "id": "C488",
+   "bank": "Union Bank of India"
   },
   {
    "name": "Union Bank RuPay Select Credit Card",
-   "id": "C487"
+   "id": "C487",
+   "bank": "Union Bank of India"
   },
   {
    "name": "Union Bank Visa Platinum Credit Card",
-   "id": "C486"
+   "id": "C486",
+   "bank": "Union Bank of India"
   },
   {
    "name": "Union Bank RuPay Platinum Credit Card",
-   "id": "C485"
+   "id": "C485",
+   "bank": "Union Bank of India"
   },
   {
    "name": "Union Bank Nexteria Metal Credit Card",
-   "id": "C484"
+   "id": "C484",
+   "bank": "Union Bank of India"
   },
   {
    "name": "Union Bank JCB Wellness RuPay Credit Card",
-   "id": "C483"
+   "id": "C483",
+   "bank": "Union Bank of India"
   },
   {
    "name": "Union Bank Divaa Icon Credit Card",
-   "id": "C482"
+   "id": "C482",
+   "bank": "Union Bank of India"
   },
   {
    "name": "PNB Visa Signature Credit Card",
-   "id": "C481"
+   "id": "C481",
+   "bank": "Punjab National Bank"
   },
   {
    "name": "PNB RuPay Select Credit Card",
-   "id": "C480"
+   "id": "C480",
+   "bank": "Punjab National Bank"
   },
   {
    "name": "PNB RuPay Platinum Credit Card",
-   "id": "C479"
+   "id": "C479",
+   "bank": "Punjab National Bank"
   },
   {
    "name": "PNB RuPay Millennial Credit Card",
-   "id": "C478"
+   "id": "C478",
+   "bank": "Punjab National Bank"
   },
   {
    "name": "PNB LUXURA Metal Credit Card (RuPay)",
-   "id": "C477"
+   "id": "C477",
+   "bank": "Punjab National Bank"
   },
   {
    "name": "PNB LUXURA Metal Credit Card (Visa)",
-   "id": "C476"
+   "id": "C476",
+   "bank": "Punjab National Bank"
   },
   {
    "name": "IDBI Winnings Credit Card",
-   "id": "C475"
+   "id": "C475",
+   "bank": "IDBI Bank"
   },
   {
    "name": "IDBI Royale Signature Credit Card",
-   "id": "C474"
+   "id": "C474",
+   "bank": "IDBI Bank"
   },
   {
    "name": "LIC IDBI Lumine Platinum Credit Card",
-   "id": "C473"
+   "id": "C473",
+   "bank": "IDBI Bank"
   },
   {
    "name": "LIC IDBI Eclat Select Credit Card",
-   "id": "C472"
+   "id": "C472",
+   "bank": "IDBI Bank"
   },
   {
    "name": "IDBI Euphoria World Credit Card",
-   "id": "C471"
+   "id": "C471",
+   "bank": "IDBI Bank"
   },
   {
    "name": "IDBI Aspire Platinum Credit Card",
-   "id": "C470"
+   "id": "C470",
+   "bank": "IDBI Bank"
   },
   {
    "name": "Canara RuPay Select Credit Card",
-   "id": "C469"
+   "id": "C469",
+   "bank": "Canara Bank"
   },
   {
    "name": "Standard Chartered Smart Credit Card",
-   "id": "C468"
+   "id": "C468",
+   "bank": "Standard Chartered"
   },
   {
    "name": "Standard Chartered Simply Cash Credit Card",
-   "id": "C467"
+   "id": "C467",
+   "bank": "Standard Chartered"
   },
   {
    "name": "Standard Chartered Beyond Credit Card",
-   "id": "C466"
+   "id": "C466",
+   "bank": "Standard Chartered"
   },
   {
    "name": "HSBC Taj Credit Card",
-   "id": "C465"
+   "id": "C465",
+   "bank": "HSBC"
   },
   {
    "name": "HSBC RuPay Platinum Credit Card",
-   "id": "C464"
+   "id": "C464",
+   "bank": "HSBC"
   },
   {
    "name": "HSBC RuPay Cashback Credit Card",
-   "id": "C463"
+   "id": "C463",
+   "bank": "HSBC"
   },
   {
    "name": "Paytm AU",
-   "id": "C462"
+   "id": "C462",
+   "bank": "AU Small Finance"
   },
   {
    "name": "CheQ AU (RuPay)",
-   "id": "C461"
+   "id": "C461",
+   "bank": "AU Small Finance"
   },
   {
    "name": "CheQ AU (Visa)",
-   "id": "C460"
+   "id": "C460",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Zenith (RuPay)",
-   "id": "C459"
+   "id": "C459",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Zenith (Visa)",
-   "id": "C458"
+   "id": "C458",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Zaggle (RuPay)",
-   "id": "C457"
+   "id": "C457",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Zaggle (Visa)",
-   "id": "C456"
+   "id": "C456",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Xcite Ultra (RuPay)",
-   "id": "C455"
+   "id": "C455",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Xcite Ultra (Visa)",
-   "id": "C454"
+   "id": "C454",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Vetta (RuPay)",
-   "id": "C453"
+   "id": "C453",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Vetta (Visa)",
-   "id": "C452"
+   "id": "C452",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Tejas (RuPay)",
-   "id": "C451"
+   "id": "C451",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Tejas (Visa)",
-   "id": "C450"
+   "id": "C450",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Spont",
-   "id": "C449"
+   "id": "C449",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Laksya (RuPay)",
-   "id": "C448"
+   "id": "C448",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Laksya (Visa)",
-   "id": "C447"
+   "id": "C447",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Kosmo",
-   "id": "C446"
+   "id": "C446",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU InstaPay",
-   "id": "C445"
+   "id": "C445",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU CS",
-   "id": "C444"
+   "id": "C444",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU CA Metal",
-   "id": "C443"
+   "id": "C443",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Ananta",
-   "id": "C442"
+   "id": "C442",
+   "bank": "AU Small Finance"
   },
   {
    "name": "Federal Signet (Mastercard)",
-   "id": "C441"
+   "id": "C441",
+   "bank": "Federal Bank"
   },
   {
    "name": "Federal Celesta (Mastercard)",
-   "id": "C440"
+   "id": "C440",
+   "bank": "Federal Bank"
   },
   {
    "name": "slice UPI Credit Card",
-   "id": "C439"
+   "id": "C439",
+   "bank": "slice Small Finance Bank"
   },
   {
    "name": "Scapia BOBCARD Credit Card (RuPay)",
-   "id": "C438"
+   "id": "C438",
+   "bank": "Scapia (BOBCARD)"
   },
   {
    "name": "Scapia BOBCARD Credit Card (Visa)",
-   "id": "C437"
+   "id": "C437",
+   "bank": "Scapia (BOBCARD)"
   },
   {
    "name": "Jupiter Edge+ CSB Bank Credit Card (Mastercard)",
-   "id": "C436"
+   "id": "C436",
+   "bank": "Jupiter (CSB Bank)"
   },
   {
    "name": "Jupiter Edge+ CSB Bank Credit Card (RuPay)",
-   "id": "C435"
+   "id": "C435",
+   "bank": "Jupiter (CSB Bank)"
   },
   {
    "name": "Federal RuPay Wave",
-   "id": "C434"
+   "id": "C434",
+   "bank": "Federal Bank"
   },
   {
    "name": "Federal ValueMax Fuel Card",
-   "id": "C433"
+   "id": "C433",
+   "bank": "Federal Bank"
   },
   {
    "name": "Paisabazaar PaisaBack Federal Credit Card",
-   "id": "C432"
+   "id": "C432",
+   "bank": "Federal Bank"
   },
   {
    "name": "Federal Imperio (Mastercard)",
-   "id": "C431"
+   "id": "C431",
+   "bank": "Federal Bank"
   },
   {
    "name": "Federal Imperio (Visa)",
-   "id": "C430"
+   "id": "C430",
+   "bank": "Federal Bank"
   },
   {
    "name": "YES BANK Wellness Plus",
-   "id": "C429"
+   "id": "C429",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK Wellness",
-   "id": "C428"
+   "id": "C428",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK UNI",
-   "id": "C427"
+   "id": "C427",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK SELECT (Mastercard)",
-   "id": "C426"
+   "id": "C426",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK SELECT (Visa)",
-   "id": "C425"
+   "id": "C425",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK RuPay Credit Card",
-   "id": "C424"
+   "id": "C424",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK RESERV (Mastercard)",
-   "id": "C423"
+   "id": "C423",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK RESERV (Visa)",
-   "id": "C422"
+   "id": "C422",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES Private",
-   "id": "C421"
+   "id": "C421",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK Paisabazaar PaisaSave (RuPay)",
-   "id": "C420"
+   "id": "C420",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK Paisabazaar PaisaSave (Mastercard)",
-   "id": "C419"
+   "id": "C419",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK Niyo",
-   "id": "C418"
+   "id": "C418",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK FinBooster",
-   "id": "C417"
+   "id": "C417",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK BYOC Rewards (Mastercard)",
-   "id": "C416"
+   "id": "C416",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK BYOC Rewards (Visa)",
-   "id": "C415"
+   "id": "C415",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK BYOC Cashback (Mastercard)",
-   "id": "C414"
+   "id": "C414",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES BANK BYOC Cashback (Visa)",
-   "id": "C413"
+   "id": "C413",
+   "bank": "Yes Bank"
   },
   {
    "name": "Kiwi Neon RuPay (paid membership)",
-   "id": "C412"
+   "id": "C412",
+   "bank": "Kiwi (Yes Bank)"
   },
   {
    "name": "BOBCARD Yoddha (Indian Army)",
-   "id": "C411"
+   "id": "C411",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "BOBCARD Vikram (Defence)",
-   "id": "C410"
+   "id": "C410",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "BOBCARD Uni GoldX (RuPay)",
-   "id": "C409"
+   "id": "C409",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "BOBCARD Uni GoldX (Visa)",
-   "id": "C408"
+   "id": "C408",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "BOBCARD Tiara",
-   "id": "C407"
+   "id": "C407",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "Snapdeal BOBCARD",
-   "id": "C406"
+   "id": "C406",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "BOBCARD Premier",
-   "id": "C405"
+   "id": "C405",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "BOBCARD One",
-   "id": "C404"
+   "id": "C404",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "IRCTC BOBCARD",
-   "id": "C403"
+   "id": "C403",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "HPCL Energie BOBCARD",
-   "id": "C402"
+   "id": "C402",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "Etihad Guest BOBCARD",
-   "id": "C401"
+   "id": "C401",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "BOBCARD Empower Business",
-   "id": "C400"
+   "id": "C400",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "BOBCARD Easy",
-   "id": "C399"
+   "id": "C399",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "BOBCARD Cashback",
-   "id": "C398"
+   "id": "C398",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "RBL World Safari Plus",
-   "id": "C397"
+   "id": "C397",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL World Safari Lite (Visa)",
-   "id": "C396"
+   "id": "C396",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL World Safari Lite (RuPay)",
-   "id": "C395"
+   "id": "C395",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL World Safari Lite (Mastercard)",
-   "id": "C394"
+   "id": "C394",
+   "bank": "RBL Bank"
   },
   {
    "name": "TVS Credit RBL Bank Gold Credit Card (RuPay)",
-   "id": "C393"
+   "id": "C393",
+   "bank": "RBL Bank"
   },
   {
    "name": "TVS Credit RBL Bank Gold Credit Card (Mastercard)",
-   "id": "C392"
+   "id": "C392",
+   "bank": "RBL Bank"
   },
   {
    "name": "TVS Credit RBL Bank Credit Card (RuPay)",
-   "id": "C391"
+   "id": "C391",
+   "bank": "RBL Bank"
   },
   {
    "name": "TVS Credit RBL Bank Credit Card (Mastercard)",
-   "id": "C390"
+   "id": "C390",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Shoppers Stop Platinum",
-   "id": "C389"
+   "id": "C389",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Shoppers Stop Gold",
-   "id": "C388"
+   "id": "C388",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Shoppers Stop Black",
-   "id": "C387"
+   "id": "C387",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL SalarySe UP",
-   "id": "C386"
+   "id": "C386",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Play (Visa)",
-   "id": "C385"
+   "id": "C385",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Play (Mastercard)",
-   "id": "C384"
+   "id": "C384",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Platinum Maxima Plus",
-   "id": "C383"
+   "id": "C383",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Platinum Maxima",
-   "id": "C382"
+   "id": "C382",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Platinum Delight (Visa)",
-   "id": "C381"
+   "id": "C381",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Platinum Delight (Mastercard)",
-   "id": "C380"
+   "id": "C380",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Bank Patanjali Vishisht",
-   "id": "C379"
+   "id": "C379",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Bank Patanjali Swarn",
-   "id": "C378"
+   "id": "C378",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Nova (Visa)",
-   "id": "C377"
+   "id": "C377",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Nova (Mastercard)",
-   "id": "C376"
+   "id": "C376",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Lumiere (Visa)",
-   "id": "C375"
+   "id": "C375",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Lumiere (Mastercard)",
-   "id": "C374"
+   "id": "C374",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Jalsa",
-   "id": "C373"
+   "id": "C373",
+   "bank": "RBL Bank"
   },
   {
    "name": "IRCTC RBL Bank Credit Card (RuPay)",
-   "id": "C372"
+   "id": "C372",
+   "bank": "RBL Bank"
   },
   {
    "name": "IRCTC RBL Bank Credit Card (Mastercard)",
-   "id": "C371"
+   "id": "C371",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Insignia Preferred Banking (Visa)",
-   "id": "C370"
+   "id": "C370",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Insignia Preferred Banking (Mastercard)",
-   "id": "C369"
+   "id": "C369",
+   "bank": "RBL Bank"
   },
   {
    "name": "IndianOil RBL Bank Credit Card (RuPay)",
-   "id": "C368"
+   "id": "C368",
+   "bank": "RBL Bank"
   },
   {
    "name": "IndianOil RBL Bank Credit Card (Mastercard)",
-   "id": "C367"
+   "id": "C367",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Icon (Visa)",
-   "id": "C366"
+   "id": "C366",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Cookies (Visa)",
-   "id": "C365"
+   "id": "C365",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Cookies (Mastercard)",
-   "id": "C364"
+   "id": "C364",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Apex",
-   "id": "C363"
+   "id": "C363",
+   "bank": "RBL Bank"
   },
   {
    "name": "IndusInd Indus Solitaire",
-   "id": "C362"
+   "id": "C362",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Samman",
-   "id": "C361"
+   "id": "C361",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Platinum RuPay",
-   "id": "C360"
+   "id": "C360",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Platinum (Mastercard)",
-   "id": "C359"
+   "id": "C359",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Platinum (Visa)",
-   "id": "C358"
+   "id": "C358",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Jio-bp Mobility+",
-   "id": "C357"
+   "id": "C357",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Indulge",
-   "id": "C356"
+   "id": "C356",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd EazyDiner Signature",
-   "id": "C355"
+   "id": "C355",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Crest",
-   "id": "C354"
+   "id": "C354",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Celesta",
-   "id": "C353"
+   "id": "C353",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Cashin Plus",
-   "id": "C352"
+   "id": "C352",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Cashin",
-   "id": "C351"
+   "id": "C351",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IDFC FIRST WOW! Black (RuPay)",
-   "id": "C350"
+   "id": "C350",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST WOW! Black (Mastercard)",
-   "id": "C349"
+   "id": "C349",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC First SWYP (RuPay)",
-   "id": "C348"
+   "id": "C348",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST Quantum+ Credit Card",
-   "id": "C347"
+   "id": "C347",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST Private Credit Card (RuPay)",
-   "id": "C346"
+   "id": "C346",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST Private Credit Card (Visa)",
-   "id": "C345"
+   "id": "C345",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST Power Credit Card",
-   "id": "C344"
+   "id": "C344",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "LIC Select IDFC FIRST Credit Card",
-   "id": "C343"
+   "id": "C343",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "LIC Classic IDFC FIRST Credit Card",
-   "id": "C342"
+   "id": "C342",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST Gaj Credit Card (RuPay)",
-   "id": "C341"
+   "id": "C341",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST Gaj Credit Card (Visa)",
-   "id": "C340"
+   "id": "C340",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST EA₹N RuPay Credit Card",
-   "id": "C339"
+   "id": "C339",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST Diamond Reserve (RuPay)",
-   "id": "C338"
+   "id": "C338",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST Diamond Reserve (Visa)",
-   "id": "C337"
+   "id": "C337",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "Kotak White Credit Card",
-   "id": "C336"
+   "id": "C336",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak UPI RuPay Credit Card",
-   "id": "C335"
+   "id": "C335",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Solitaire Credit Card",
-   "id": "C334"
+   "id": "C334",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "PVR INOX Kotak Credit Card (RuPay)",
-   "id": "C333"
+   "id": "C333",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "PVR INOX Kotak Credit Card (Visa)",
-   "id": "C332"
+   "id": "C332",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak League Platinum (RuPay)",
-   "id": "C331"
+   "id": "C331",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak 811 Credit Card",
-   "id": "C330"
+   "id": "C330",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak811 super.money Credit Card",
-   "id": "C329"
+   "id": "C329",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Cashback+ Prime Credit Card (RuPay)",
-   "id": "C328"
+   "id": "C328",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Cashback+ Prime Credit Card (Visa)",
-   "id": "C327"
+   "id": "C327",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Biz Credit Card",
-   "id": "C326"
+   "id": "C326",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Air+ Prime Credit Card",
-   "id": "C325"
+   "id": "C325",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Air+ Credit Card (RuPay)",
-   "id": "C324"
+   "id": "C324",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Air+ Credit Card (Visa)",
-   "id": "C323"
+   "id": "C323",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Air Credit Card (RuPay)",
-   "id": "C322"
+   "id": "C322",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Air Credit Card (Visa)",
-   "id": "C321"
+   "id": "C321",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "SpiceJet Axis Bank Voyage Black Credit Card",
-   "id": "C320"
+   "id": "C320",
+   "bank": "Axis Bank"
   },
   {
    "name": "SpiceJet Axis Bank Voyage Credit Card",
-   "id": "C319"
+   "id": "C319",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Bank Shoppers Stop Credit Card",
-   "id": "C318"
+   "id": "C318",
+   "bank": "Axis Bank"
   },
   {
    "name": "Scapia Axis Bank Credit Card (RuPay)",
-   "id": "C317"
+   "id": "C317",
+   "bank": "Axis Bank"
   },
   {
    "name": "Scapia Axis Bank Credit Card (Mastercard)",
-   "id": "C316"
+   "id": "C316",
+   "bank": "Axis Bank"
   },
   {
    "name": "Samsung Axis Bank Infinite Credit Card",
-   "id": "C315"
+   "id": "C315",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Magnus for Burgundy",
-   "id": "C314"
+   "id": "C314",
+   "bank": "Axis Bank"
   },
   {
    "name": "LIC Axis Bank Signature Credit Card",
-   "id": "C313"
+   "id": "C313",
+   "bank": "Axis Bank"
   },
   {
    "name": "LIC Axis Bank RuPay Credit Card",
-   "id": "C312"
+   "id": "C312",
+   "bank": "Axis Bank"
   },
   {
    "name": "LIC Axis Bank Platinum Credit Card",
-   "id": "C311"
+   "id": "C311",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Bank Freecharge Plus Credit Card",
-   "id": "C310"
+   "id": "C310",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Bank Burgundy Private The One Card",
-   "id": "C309"
+   "id": "C309",
+   "bank": "Axis Bank"
   },
   {
    "name": "IndiGo Axis Bank Premium Credit Card",
-   "id": "C308"
+   "id": "C308",
+   "bank": "Axis Bank"
   },
   {
    "name": "IndiGo Axis Bank Credit Card",
-   "id": "C307"
+   "id": "C307",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Bank SUPERMONEY RuPay Credit Card",
-   "id": "C306"
+   "id": "C306",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Bank KWIK Credit Card",
-   "id": "C305"
+   "id": "C305",
+   "bank": "Axis Bank"
   },
   {
    "name": "Google Pay Flex Axis Bank Credit Card",
-   "id": "C304"
+   "id": "C304",
+   "bank": "Axis Bank"
   },
   {
    "name": "Fibe Axis Bank Credit Card",
-   "id": "C303"
+   "id": "C303",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Bank Cashback Credit Card",
-   "id": "C302"
+   "id": "C302",
+   "bank": "Axis Bank"
   },
   {
    "name": "Times Black ICICI Bank Credit Card",
-   "id": "C301"
+   "id": "C301",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI HPCL Super Saver Credit Card (Mastercard)",
-   "id": "C300"
+   "id": "C300",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Bank HPCL Coral Credit Card (Mastercard)",
-   "id": "C299"
+   "id": "C299",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Bank HPCL Coral Credit Card (Visa)",
-   "id": "C298"
+   "id": "C298",
+   "bank": "ICICI Bank"
   },
   {
    "name": "Emirates Skywards ICICI Bank Sapphiro Credit Card",
-   "id": "C297"
+   "id": "C297",
+   "bank": "ICICI Bank"
   },
   {
    "name": "Emirates Skywards ICICI Bank Emeralde Credit Card",
-   "id": "C296"
+   "id": "C296",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Bank Emeralde Credit Card (Visa)",
-   "id": "C295"
+   "id": "C295",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Bank Emeralde Credit Card (Amex)",
-   "id": "C294"
+   "id": "C294",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Bank Emeralde Credit Card (Mastercard)",
-   "id": "C293"
+   "id": "C293",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Coral (RuPay)",
-   "id": "C292"
+   "id": "C292",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Coral (Amex)",
-   "id": "C291"
+   "id": "C291",
+   "bank": "ICICI Bank"
   },
   {
    "name": "Adani One ICICI Bank Signature Credit Card",
-   "id": "C290"
+   "id": "C290",
+   "bank": "ICICI Bank"
   },
   {
    "name": "Adani One ICICI Bank Platinum Credit Card",
-   "id": "C289"
+   "id": "C289",
+   "bank": "ICICI Bank"
   },
   {
    "name": "Shaurya Select SBI Card",
-   "id": "C288"
+   "id": "C288",
+   "bank": "SBI Card"
   },
   {
    "name": "Shaurya SBI Card",
-   "id": "C287"
+   "id": "C287",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card UNNATI (Mastercard)",
-   "id": "C286"
+   "id": "C286",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card UNNATI (Visa)",
-   "id": "C285"
+   "id": "C285",
+   "bank": "SBI Card"
   },
   {
    "name": "Paytm SBI Card (RuPay)",
-   "id": "C284"
+   "id": "C284",
+   "bank": "SBI Card"
   },
   {
    "name": "Paytm SBI Card (Visa)",
-   "id": "C283"
+   "id": "C283",
+   "bank": "SBI Card"
   },
   {
    "name": "Landmark Rewards SBI Card SELECT (RuPay)",
-   "id": "C282"
+   "id": "C282",
+   "bank": "SBI Card"
   },
   {
    "name": "Landmark Rewards SBI Card SELECT (Visa)",
-   "id": "C281"
+   "id": "C281",
+   "bank": "SBI Card"
   },
   {
    "name": "Landmark Rewards SBI Card PRIME (RuPay)",
-   "id": "C280"
+   "id": "C280",
+   "bank": "SBI Card"
   },
   {
    "name": "Landmark Rewards SBI Card PRIME (Visa)",
-   "id": "C279"
+   "id": "C279",
+   "bank": "SBI Card"
   },
   {
    "name": "Landmark Rewards SBI Card (RuPay)",
-   "id": "C278"
+   "id": "C278",
+   "bank": "SBI Card"
   },
   {
    "name": "Landmark Rewards SBI Card (Visa)",
-   "id": "C277"
+   "id": "C277",
+   "bank": "SBI Card"
   },
   {
    "name": "IRCTC SBI Card Premier (RuPay)",
-   "id": "C276"
+   "id": "C276",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI BPCL (RuPay)",
-   "id": "C275"
+   "id": "C275",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI BPCL Octane (RuPay)",
-   "id": "C274"
+   "id": "C274",
+   "bank": "SBI Card"
   },
   {
    "name": "Apollo SBI Card SELECT (RuPay)",
-   "id": "C273"
+   "id": "C273",
+   "bank": "SBI Card"
   },
   {
    "name": "Apollo SBI Card SELECT (Mastercard)",
-   "id": "C272"
+   "id": "C272",
+   "bank": "SBI Card"
   },
   {
    "name": "Apollo SBI Card (RuPay)",
-   "id": "C271"
+   "id": "C271",
+   "bank": "SBI Card"
   },
   {
    "name": "Apollo SBI Card (Mastercard)",
-   "id": "C270"
+   "id": "C270",
+   "bank": "SBI Card"
   },
   {
    "name": "Tata Card SELECT (Visa)",
-   "id": "C269"
+   "id": "C269",
+   "bank": "SBI Card"
   },
   {
    "name": "Tata Card SELECT (Mastercard)",
-   "id": "C268"
+   "id": "C268",
+   "bank": "SBI Card"
   },
   {
    "name": "Tata Card (Visa)",
-   "id": "C267"
+   "id": "C267",
+   "bank": "SBI Card"
   },
   {
    "name": "Tata Card (Mastercard)",
-   "id": "C266"
+   "id": "C266",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI SimplySAVE UPI (RuPay)",
-   "id": "C265"
+   "id": "C265",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card Prime (RuPay)",
-   "id": "C264"
+   "id": "C264",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card Prime (Amex)",
-   "id": "C263"
+   "id": "C263",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card Prime (Mastercard)",
-   "id": "C262"
+   "id": "C262",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card MILES (RuPay)",
-   "id": "C261"
+   "id": "C261",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card MILES (Mastercard)",
-   "id": "C260"
+   "id": "C260",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card Elite (Amex)",
-   "id": "C259"
+   "id": "C259",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card Elite (Mastercard)",
-   "id": "C258"
+   "id": "C258",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Cashback (RuPay)",
-   "id": "C257"
+   "id": "C257",
+   "bank": "SBI Card"
   },
   {
    "name": "Reliance SBI Card PRIME (RuPay)",
-   "id": "C256"
+   "id": "C256",
+   "bank": "SBI Card"
   },
   {
    "name": "Reliance SBI Card PRIME (Mastercard)",
-   "id": "C255"
+   "id": "C255",
+   "bank": "SBI Card"
   },
   {
    "name": "Reliance SBI Card (RuPay)",
-   "id": "C254"
+   "id": "C254",
+   "bank": "SBI Card"
   },
   {
    "name": "Reliance SBI Card (Mastercard)",
-   "id": "C253"
+   "id": "C253",
+   "bank": "SBI Card"
   },
   {
    "name": "PhonePe SBI Card PURPLE (RuPay)",
-   "id": "C252"
+   "id": "C252",
+   "bank": "SBI Card"
   },
   {
    "name": "PhonePe SBI Card PURPLE (Visa)",
-   "id": "C251"
+   "id": "C251",
+   "bank": "SBI Card"
   },
   {
    "name": "KrisFlyer SBI Card Apex (Visa)",
-   "id": "C250"
+   "id": "C250",
+   "bank": "SBI Card"
   },
   {
    "name": "KrisFlyer SBI Card Apex (Mastercard)",
-   "id": "C249"
+   "id": "C249",
+   "bank": "SBI Card"
   },
   {
    "name": "IndiGo SBI Card ELITE (RuPay)",
-   "id": "C248"
+   "id": "C248",
+   "bank": "SBI Card"
   },
   {
    "name": "IndiGo SBI Card ELITE (Mastercard)",
-   "id": "C247"
+   "id": "C247",
+   "bank": "SBI Card"
   },
   {
    "name": "IndiGo SBI Card (RuPay)",
-   "id": "C246"
+   "id": "C246",
+   "bank": "SBI Card"
   },
   {
    "name": "IndiGo SBI Card (Mastercard)",
-   "id": "C245"
+   "id": "C245",
+   "bank": "SBI Card"
   },
   {
    "name": "Google Pay Flex SBI Card (RuPay)",
-   "id": "C244"
+   "id": "C244",
+   "bank": "SBI Card"
   },
   {
    "name": "Google Pay Flex SBI Card (Visa)",
-   "id": "C243"
+   "id": "C243",
+   "bank": "SBI Card"
   },
   {
    "name": "PhonePe HDFC Bank Uno",
-   "id": "C242"
+   "id": "C242",
+   "bank": "HDFC Bank"
   },
   {
    "name": "PhonePe HDFC Bank Ultimo",
-   "id": "C241"
+   "id": "C241",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Bank UPI RuPay Credit Card",
-   "id": "C240"
+   "id": "C240",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Shoppers Stop Black",
-   "id": "C239"
+   "id": "C239",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Regalia (Mastercard)",
-   "id": "C238"
+   "id": "C238",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Regalia (Visa)",
-   "id": "C237"
+   "id": "C237",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Pixel Times Rush",
-   "id": "C236"
+   "id": "C236",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Pixel Go (RuPay)",
-   "id": "C235"
+   "id": "C235",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Pixel Go (Visa)",
-   "id": "C234"
+   "id": "C234",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC MoneyBack",
-   "id": "C233"
+   "id": "C233",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Diners Club Black Metal Edition",
-   "id": "C232"
+   "id": "C232",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC BizPower (RuPay)",
-   "id": "C231"
+   "id": "C231",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC BizPower (Mastercard)",
-   "id": "C230"
+   "id": "C230",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC BizPower (Visa)",
-   "id": "C229"
+   "id": "C229",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC BizGrow (RuPay)",
-   "id": "C228"
+   "id": "C228",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC BizGrow (Mastercard)",
-   "id": "C227"
+   "id": "C227",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC BizGrow (Visa)",
-   "id": "C226"
+   "id": "C226",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Biz Black Metal Edition",
-   "id": "C225"
+   "id": "C225",
+   "bank": "HDFC Bank"
   },
   {
    "name": "IDFC FIRST Ashva (RuPay)",
-   "id": "C224"
+   "id": "C224",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST Mayura (RuPay)",
-   "id": "C223"
+   "id": "C223",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "PhonePe SBI Card SELECT BLACK (RuPay)",
-   "id": "C222"
+   "id": "C222",
+   "bank": "SBI Card"
   },
   {
    "name": "IDFC First Wealth (RuPay)",
-   "id": "C221"
+   "id": "C221",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC First Millennia (RuPay)",
-   "id": "C220"
+   "id": "C220",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC First Select (RuPay)",
-   "id": "C219"
+   "id": "C219",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC First Classic (RuPay)",
-   "id": "C218"
+   "id": "C218",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "Axis Neo (RuPay)",
-   "id": "C217"
+   "id": "C217",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis MY Zone (RuPay)",
-   "id": "C216"
+   "id": "C216",
+   "bank": "Axis Bank"
   },
   {
    "name": "IndusInd Bank Platinum Aura Edge Credit Card (Mastercard)",
-   "id": "C215"
+   "id": "C215",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "ICICI Bank Platinum Chip Credit Card (Mastercard)",
-   "id": "C214"
+   "id": "C214",
+   "bank": "ICICI Bank"
   },
   {
    "name": "IndianOil RBL Bank XTRA Credit Card (RuPay)",
-   "id": "C213"
+   "id": "C213",
+   "bank": "RBL Bank"
   },
   {
    "name": "ixigo AU Credit Card (Visa)",
-   "id": "C212"
+   "id": "C212",
+   "bank": "AU Small Finance"
   },
   {
    "name": "MakeMyTrip ICICI Bank Credit Card (RuPay)",
-   "id": "C211"
+   "id": "C211",
+   "bank": "ICICI Bank"
   },
   {
    "name": "IRCTC SBI Card (RuPay)",
-   "id": "C210"
+   "id": "C210",
+   "bank": "SBI Card"
   },
   {
    "name": "IndiGo IDFC FIRST Dual Credit Card (RuPay)",
-   "id": "C209"
+   "id": "C209",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "KrisFlyer SBI Card (Visa)",
-   "id": "C208"
+   "id": "C208",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card MILES PRIME (RuPay)",
-   "id": "C207"
+   "id": "C207",
+   "bank": "SBI Card"
   },
   {
    "name": "Titan SBI Card (RuPay)",
-   "id": "C206"
+   "id": "C206",
+   "bank": "SBI Card"
   },
   {
    "name": "Axis Bank Horizon Credit Card (Mastercard)",
-   "id": "C205"
+   "id": "C205",
+   "bank": "Axis Bank"
   },
   {
    "name": "Eternal SBI Card (RuPay)",
-   "id": "C204"
+   "id": "C204",
+   "bank": "SBI Card"
   },
   {
    "name": "Tata Neu Plus SBI Card (RuPay)",
-   "id": "C203"
+   "id": "C203",
+   "bank": "SBI Card"
   },
   {
    "name": "Tata Neu Infinity SBI Card (RuPay)",
-   "id": "C202"
+   "id": "C202",
+   "bank": "SBI Card"
   },
   {
    "name": "Flipkart SBI Credit Card (Mastercard)",
-   "id": "C201"
+   "id": "C201",
+   "bank": "SBI Card"
   },
   {
    "name": "IndiGo Kotak Premium Credit Card (RuPay)",
-   "id": "C200"
+   "id": "C200",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "IndiGo Kotak Credit Card (RuPay)",
-   "id": "C199"
+   "id": "C199",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "IndianOil Kotak Credit Card (RuPay)",
-   "id": "C198"
+   "id": "C198",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Cashback+ Credit Card (RuPay)",
-   "id": "C197"
+   "id": "C197",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "RBL World Safari Credit Card (Mastercard)",
-   "id": "C196"
+   "id": "C196",
+   "bank": "RBL Bank"
   },
   {
    "name": "Axis Atlas Credit Card (Mastercard)",
-   "id": "C195"
+   "id": "C195",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Bank Olympus Credit Card (Mastercard)",
-   "id": "C194"
+   "id": "C194",
+   "bank": "Axis Bank"
   },
   {
    "name": "IndusInd EazyDiner Platinum (RuPay)",
-   "id": "C193"
+   "id": "C193",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "HDFC Pixel Play (RuPay)",
-   "id": "C192"
+   "id": "C192",
+   "bank": "HDFC Bank"
   },
   {
    "name": "SBI Card Miles Elite (RuPay)",
-   "id": "C191"
+   "id": "C191",
+   "bank": "SBI Card"
   },
   {
    "name": "BOB Eterna (RuPay)",
-   "id": "C190"
+   "id": "C190",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "AU Zenith+ (RuPay)",
-   "id": "C189"
+   "id": "C189",
+   "bank": "AU Small Finance"
   },
   {
    "name": "Bajaj Finserv RBL SuperCard (variant unspecified) (Mastercard)",
-   "id": "C188"
+   "id": "C188",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL ShopRite (RuPay)",
-   "id": "C187"
+   "id": "C187",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL ShopRite (Visa)",
-   "id": "C186"
+   "id": "C186",
+   "bank": "RBL Bank"
   },
   {
    "name": "YES Bank Elite+ (formerly Premia) (RuPay)",
-   "id": "C185"
+   "id": "C185",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES Bank Marquee (RuPay)",
-   "id": "C184"
+   "id": "C184",
+   "bank": "Yes Bank"
   },
   {
    "name": "IndusInd Pioneer Heritage (Mastercard)",
-   "id": "C183"
+   "id": "C183",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IDFC First WOW (RuPay)",
-   "id": "C182"
+   "id": "C182",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "Kotak WhiteReserve (RuPay)",
-   "id": "C181"
+   "id": "C181",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Axis Indian Oil (Visa)",
-   "id": "C180"
+   "id": "C180",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Magnus (RuPay)",
-   "id": "C179"
+   "id": "C179",
+   "bank": "Axis Bank"
   },
   {
    "name": "ICICI HPCL Super Saver Credit Card (Visa)",
-   "id": "C178"
+   "id": "C178",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Rubyx (RuPay)",
-   "id": "C177"
+   "id": "C177",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Rubyx (Visa)",
-   "id": "C176"
+   "id": "C176",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Rubyx (Amex)",
-   "id": "C175"
+   "id": "C175",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Sapphiro (RuPay)",
-   "id": "C174"
+   "id": "C174",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Sapphiro (Visa)",
-   "id": "C173"
+   "id": "C173",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Sapphiro (Amex)",
-   "id": "C172"
+   "id": "C172",
+   "bank": "ICICI Bank"
   },
   {
    "name": "HDFC IndianOil Credit Card (RuPay)",
-   "id": "C171"
+   "id": "C171",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Freedom (Visa)",
-   "id": "C170"
+   "id": "C170",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Tata Neu Infinity (Visa)",
-   "id": "C169"
+   "id": "C169",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Tata Neu Plus (Visa)",
-   "id": "C168"
+   "id": "C168",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC MoneyBack+ (RuPay)",
-   "id": "C167"
+   "id": "C167",
+   "bank": "HDFC Bank"
   },
   {
    "name": "IndusInd Bank Platinum Aura Edge Credit Card (Visa)",
-   "id": "C166"
+   "id": "C166",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IRCTC HDFC Bank Credit Card",
-   "id": "C165"
+   "id": "C165",
+   "bank": "HDFC Bank"
   },
   {
    "name": "Axis Bank Reserve Credit Card",
-   "id": "C164"
+   "id": "C164",
+   "bank": "Axis Bank"
   },
   {
    "name": "ICICI Bank Platinum Chip Credit Card (Visa)",
-   "id": "C163"
+   "id": "C163",
+   "bank": "ICICI Bank"
   },
   {
    "name": "IDFC FIRST Power+ Credit Card",
-   "id": "C162"
+   "id": "C162",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IndianOil RBL Bank XTRA Credit Card (Mastercard)",
-   "id": "C161"
+   "id": "C161",
+   "bank": "RBL Bank"
   },
   {
    "name": "ixigo AU Credit Card (RuPay)",
-   "id": "C160"
+   "id": "C160",
+   "bank": "AU Small Finance"
   },
   {
    "name": "MakeMyTrip ICICI Bank Credit Card (Mastercard)",
-   "id": "C159"
+   "id": "C159",
+   "bank": "ICICI Bank"
   },
   {
    "name": "IRCTC SBI Card Premier",
-   "id": "C158"
+   "id": "C158",
+   "bank": "SBI Card"
   },
   {
    "name": "IRCTC SBI Card (Visa)",
-   "id": "C157"
+   "id": "C157",
+   "bank": "SBI Card"
   },
   {
    "name": "Kotak 811 Dream Different Credit Card (Visa)",
-   "id": "C156"
+   "id": "C156",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "IndiGo IDFC FIRST Dual Credit Card (Mastercard)",
-   "id": "C155"
+   "id": "C155",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "KrisFlyer SBI Card (Mastercard)",
-   "id": "C154"
+   "id": "C154",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card MILES PRIME (Mastercard)",
-   "id": "C153"
+   "id": "C153",
+   "bank": "SBI Card"
   },
   {
    "name": "Titan SBI Card (Visa)",
-   "id": "C152"
+   "id": "C152",
+   "bank": "SBI Card"
   },
   {
    "name": "IDFC FIRST Hello Cashback Credit Card",
-   "id": "C150"
+   "id": "C150",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "HSBC Live+ Credit Card",
-   "id": "C149"
+   "id": "C149",
+   "bank": "HSBC"
   },
   {
    "name": "Eternal SBI Card (Mastercard)",
-   "id": "C148"
+   "id": "C148",
+   "bank": "SBI Card"
   },
   {
    "name": "Tata Neu Plus SBI Card (Visa)",
-   "id": "C147"
+   "id": "C147",
+   "bank": "SBI Card"
   },
   {
    "name": "Tata Neu Infinity SBI Card (Visa)",
-   "id": "C146"
+   "id": "C146",
+   "bank": "SBI Card"
   },
   {
    "name": "Flipkart SBI Credit Card (Visa)",
-   "id": "C145"
+   "id": "C145",
+   "bank": "SBI Card"
   },
   {
    "name": "Swiggy ORNGE HDFC Bank Credit Card",
-   "id": "C144"
+   "id": "C144",
+   "bank": "HDFC Bank"
   },
   {
    "name": "Swiggy BLCK HDFC Bank Credit Card",
-   "id": "C143"
+   "id": "C143",
+   "bank": "HDFC Bank"
   },
   {
    "name": "IDFC FIRST Ashva (Visa)",
-   "id": "C142"
+   "id": "C142",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC FIRST Mayura (Visa)",
-   "id": "C141"
+   "id": "C141",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "Standard Chartered EaseMyTrip Credit Card",
-   "id": "C140"
+   "id": "C140",
+   "bank": "Standard Chartered"
   },
   {
    "name": "IndiGo Kotak Premium Credit Card (Visa)",
-   "id": "C139"
+   "id": "C139",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "IndiGo Kotak Credit Card (Visa)",
-   "id": "C138"
+   "id": "C138",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "IndianOil Kotak Credit Card (Visa)",
-   "id": "C137"
+   "id": "C137",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Cashback+ Credit Card (Visa)",
-   "id": "C136"
+   "id": "C136",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "RBL World Safari Credit Card (Visa)",
-   "id": "C135"
+   "id": "C135",
+   "bank": "RBL Bank"
   },
   {
    "name": "HSBC Premier Credit Card",
-   "id": "C134"
+   "id": "C134",
+   "bank": "HSBC"
   },
   {
    "name": "American Express SmartEarn Credit Card",
-   "id": "C133"
+   "id": "C133",
+   "bank": "American Express"
   },
   {
    "name": "American Express Membership Rewards Credit Card",
-   "id": "C132"
+   "id": "C132",
+   "bank": "American Express"
   },
   {
    "name": "American Express Gold Card",
-   "id": "C131"
+   "id": "C131",
+   "bank": "American Express"
   },
   {
    "name": "American Express Platinum Reserve Credit Card",
-   "id": "C130"
+   "id": "C130",
+   "bank": "American Express"
   },
   {
    "name": "Axis Atlas Credit Card (Visa)",
-   "id": "C129"
+   "id": "C129",
+   "bank": "Axis Bank"
   },
   {
    "name": "Amazon Pay ICICI Bank Credit Card",
-   "id": "C128"
+   "id": "C128",
+   "bank": "ICICI Bank"
   },
   {
    "name": "Marriott Bonvoy HDFC Bank Credit Card",
-   "id": "C127"
+   "id": "C127",
+   "bank": "HDFC Bank"
   },
   {
    "name": "Axis Bank Olympus Credit Card (Visa)",
-   "id": "C126"
+   "id": "C126",
+   "bank": "Axis Bank"
   },
   {
    "name": "IndusInd EazyDiner Platinum (Visa)",
-   "id": "C125"
+   "id": "C125",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "HDFC Pixel Play (Visa)",
-   "id": "C123"
+   "id": "C123",
+   "bank": "HDFC Bank"
   },
   {
    "name": "American Express Platinum Travel Credit Card",
-   "id": "C119"
+   "id": "C119",
+   "bank": "American Express"
   },
   {
    "name": "SBI Card Miles Elite (Mastercard)",
-   "id": "C118"
+   "id": "C118",
+   "bank": "SBI Card"
   },
   {
    "name": "Axis Bank Horizon Credit Card (Visa)",
-   "id": "C117"
+   "id": "C117",
+   "bank": "Axis Bank"
   },
   {
    "name": "ICICI Emeralde Private Metal",
-   "id": "C115"
+   "id": "C115",
+   "bank": "ICICI Bank"
   },
   {
    "name": "Etihad Guest BOBCARD Premium",
-   "id": "C111"
+   "id": "C111",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "IndusInd Pinnacle",
-   "id": "C110"
+   "id": "C110",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "HDFC Diners Club Privilege",
-   "id": "C109"
+   "id": "C109",
+   "bank": "HDFC Bank"
   },
   {
    "name": "SBI BPCL Octane",
-   "id": "C105"
+   "id": "C105",
+   "bank": "SBI Card"
   },
   {
    "name": "PhonePe SBI Card SELECT BLACK (Visa)",
-   "id": "C102"
+   "id": "C102",
+   "bank": "SBI Card"
   },
   {
    "name": "CRED IndusInd Bank RuPay Credit Card",
-   "id": "C100"
+   "id": "C100",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "Kiwi RuPay",
-   "id": "C099"
+   "id": "C099",
+   "bank": "Kiwi (Yes Bank)"
   },
   {
    "name": "Scapia Federal Credit Card (Visa + RuPay)",
-   "id": "C097"
+   "id": "C097",
+   "bank": "Scapia (Federal Bank)"
   },
   {
    "name": "OneCard Metal",
-   "id": "C095"
+   "id": "C095",
+   "bank": "OneCard (SBM Bank)"
   },
   {
    "name": "Federal Signet",
-   "id": "C094"
+   "id": "C094",
+   "bank": "Federal Bank"
   },
   {
    "name": "Federal Celesta",
-   "id": "C093"
+   "id": "C093",
+   "bank": "Federal Bank"
   },
   {
    "name": "BOB Eterna (Visa)",
-   "id": "C090"
+   "id": "C090",
+   "bank": "Bank of Baroda"
   },
   {
    "name": "HSBC Platinum",
-   "id": "C089"
+   "id": "C089",
+   "bank": "HSBC"
   },
   {
    "name": "HSBC TravelOne",
-   "id": "C087"
+   "id": "C087",
+   "bank": "HSBC"
   },
   {
    "name": "SC Manhattan",
-   "id": "C086"
+   "id": "C086",
+   "bank": "Standard Chartered"
   },
   {
    "name": "SC Super Value Titanium",
-   "id": "C085"
+   "id": "C085",
+   "bank": "Standard Chartered"
   },
   {
    "name": "SC Ultimate",
-   "id": "C084"
+   "id": "C084",
+   "bank": "Standard Chartered"
   },
   {
    "name": "AU Zenith+ (Visa)",
-   "id": "C083"
+   "id": "C083",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU LIT",
-   "id": "C082"
+   "id": "C082",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Altura",
-   "id": "C081"
+   "id": "C081",
+   "bank": "AU Small Finance"
   },
   {
    "name": "AU Altura Plus",
-   "id": "C080"
+   "id": "C080",
+   "bank": "AU Small Finance"
   },
   {
    "name": "Bajaj Finserv RBL SuperCard (variant unspecified) (Visa)",
-   "id": "C079"
+   "id": "C079",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Icon",
-   "id": "C078"
+   "id": "C078",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL Fun+",
-   "id": "C077"
+   "id": "C077",
+   "bank": "RBL Bank"
   },
   {
    "name": "RBL ShopRite (Mastercard)",
-   "id": "C076"
+   "id": "C076",
+   "bank": "RBL Bank"
   },
   {
    "name": "Yes Bank Ace",
-   "id": "C075"
+   "id": "C075",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES Bank Elite+ (formerly Premia) (Visa)",
-   "id": "C074"
+   "id": "C074",
+   "bank": "Yes Bank"
   },
   {
    "name": "YES Bank Marquee (Visa)",
-   "id": "C073"
+   "id": "C073",
+   "bank": "Yes Bank"
   },
   {
    "name": "IndusInd Nexxt",
-   "id": "C072"
+   "id": "C072",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Tiger",
-   "id": "C071"
+   "id": "C071",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Pioneer Heritage (Visa)",
-   "id": "C068"
+   "id": "C068",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IndusInd Legend",
-   "id": "C067"
+   "id": "C067",
+   "bank": "IndusInd Bank"
   },
   {
    "name": "IDFC First Wealth (Visa)",
-   "id": "C066"
+   "id": "C066",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC First SWYP",
-   "id": "C065"
+   "id": "C065",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC First WOW (Visa)",
-   "id": "C064"
+   "id": "C064",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC First Millennia (Visa)",
-   "id": "C063"
+   "id": "C063",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC First Select (Visa)",
-   "id": "C062"
+   "id": "C062",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "IDFC First Classic (Visa)",
-   "id": "C061"
+   "id": "C061",
+   "bank": "IDFC First Bank"
   },
   {
    "name": "Kotak WhiteReserve (Visa)",
-   "id": "C059"
+   "id": "C059",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Royale Signature Credit Card",
-   "id": "C058"
+   "id": "C058",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak 811 Dream Different Credit Card (RuPay UPI)",
-   "id": "C056"
+   "id": "C056",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak Zen Signature Credit Card",
-   "id": "C055"
+   "id": "C055",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Kotak League Platinum",
-   "id": "C054"
+   "id": "C054",
+   "bank": "Kotak Mahindra"
   },
   {
    "name": "Amex Platinum Card",
-   "id": "C050"
+   "id": "C050",
+   "bank": "American Express"
   },
   {
    "name": "Samsung Axis Bank Signature Credit Card",
-   "id": "C049"
+   "id": "C049",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Airtel",
-   "id": "C048"
+   "id": "C048",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Indian Oil (RuPay)",
-   "id": "C046"
+   "id": "C046",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Select",
-   "id": "C045"
+   "id": "C045",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Privilege",
-   "id": "C044"
+   "id": "C044",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Neo (Mastercard)",
-   "id": "C043"
+   "id": "C043",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis MY Zone (Visa)",
-   "id": "C042"
+   "id": "C042",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Ace",
-   "id": "C041"
+   "id": "C041",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Flipkart",
-   "id": "C040"
+   "id": "C040",
+   "bank": "Axis Bank"
   },
   {
    "name": "Axis Magnus (Visa)",
-   "id": "C038"
+   "id": "C038",
+   "bank": "Axis Bank"
   },
   {
    "name": "ICICI HPCL Super Saver Credit Card (RuPay)",
-   "id": "C035"
+   "id": "C035",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Rubyx (Mastercard)",
-   "id": "C032"
+   "id": "C032",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Coral",
-   "id": "C031"
+   "id": "C031",
+   "bank": "ICICI Bank"
   },
   {
    "name": "ICICI Sapphiro (Mastercard)",
-   "id": "C029"
+   "id": "C029",
+   "bank": "ICICI Bank"
   },
   {
    "name": "SBI Doctor's Card",
-   "id": "C026"
+   "id": "C026",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card Pulse",
-   "id": "C025"
+   "id": "C025",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Cashback",
-   "id": "C022"
+   "id": "C022",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI BPCL",
-   "id": "C021"
+   "id": "C021",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Aurum",
-   "id": "C020"
+   "id": "C020",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI SimplySAVE",
-   "id": "C019"
+   "id": "C019",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI SimplyCLICK",
-   "id": "C018"
+   "id": "C018",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card Prime",
-   "id": "C017"
+   "id": "C017",
+   "bank": "SBI Card"
   },
   {
    "name": "SBI Card Elite",
-   "id": "C016"
+   "id": "C016",
+   "bank": "SBI Card"
   },
   {
    "name": "HDFC Paytm Credit Card",
-   "id": "C015"
+   "id": "C015",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Shoppers Stop",
-   "id": "C014"
+   "id": "C014",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC IndianOil Credit Card (Mastercard)",
-   "id": "C011"
+   "id": "C011",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Freedom (RuPay)",
-   "id": "C010"
+   "id": "C010",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Tata Neu Infinity (RuPay)",
-   "id": "C009"
+   "id": "C009",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Tata Neu Plus (RuPay)",
-   "id": "C008"
+   "id": "C008",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Swiggy Credit Card",
-   "id": "C007"
+   "id": "C007",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC MoneyBack+ (Visa)",
-   "id": "C006"
+   "id": "C006",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Millennia",
-   "id": "C005"
+   "id": "C005",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Regalia Gold",
-   "id": "C004"
+   "id": "C004",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Diners Club Black",
-   "id": "C002"
+   "id": "C002",
+   "bank": "HDFC Bank"
   },
   {
    "name": "HDFC Infinia",
-   "id": "C001"
+   "id": "C001",
+   "bank": "HDFC Bank"
   }
  ]
 }

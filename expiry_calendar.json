@@ -124,11 +124,42 @@
     "note": "The hack's own notes say it works only while the Kotak Visa December offer (KOTAK-FASH-01, ends 2026-12-31) is active."
    }
   ],
+  "2027-01-02": [
+   {
+    "contentCode": "FED-TRENDS-01",
+    "title": "Federal Bank x Reliance Trends - 7.5% Off Up to Rs 1,000 on In-Store Shopping",
+    "validityEnd": "2027-01-01"
+   }
+  ],
+  "2027-01-04": [
+   {
+    "contentCode": "INDUS-RELDIG-01",
+    "title": "IndusInd x Reliance Digital - Up to Rs 12,000 Off on Electronics Till 3 January",
+    "validityEnd": "2027-01-03"
+   },
+   {
+    "contentCode": "BOB-AJIO-01",
+    "title": "BOBCARD x Ajio - 10% Instant Discount Up to Rs 1,000",
+    "validityEnd": "2027-01-03"
+   }
+  ],
   "2027-01-10": [
    {
     "contentCode": "HACK-KOTAKRDM-01",
     "title": "Kotak Rs 99 Redemption Fee - Redeem Points Free Before 10 January 2027",
     "validityEnd": "2027-01-09"
+   }
+  ],
+  "2027-02-01": [
+   {
+    "contentCode": "BOB-HP-01",
+    "title": "BOBCARD x HP - Up to Rs 18,000 Instant Cashback on Laptops and Desktops on EMI",
+    "validityEnd": "2027-01-31"
+   },
+   {
+    "contentCode": "INDUS-FABHTL-01",
+    "title": "IndusInd x FabHotels - Flat 25% Off Hotel Stays",
+    "validityEnd": "2027-01-31"
    }
   ],
   "2027-03-01": [

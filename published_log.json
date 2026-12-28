@@ -465,5 +465,15 @@
   "bank": "Canara Bank",
   "validityEnd": null,
   "batchSha256": "73d9cd487641bbc5f8b8ed6c8c6d38bd00167e2733c5a2481d2174b849ce79be"
+ },
+ {
+  "date": "2026-12-28",
+  "publishedAt": "2026-12-28T07:22:22+00:00",
+  "contentCode": "INDUS-YATRA-01",
+  "type": "DEAL",
+  "title": "IndusInd x Yatra - Up to Rs 4,000 Off International Flights Every Month",
+  "bank": "IndusInd Bank",
+  "validityEnd": "2027-01-31",
+  "batchSha256": "73d9cd487641bbc5f8b8ed6c8c6d38bd00167e2733c5a2481d2174b849ce79be"
  }
 ]

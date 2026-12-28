@@ -455,5 +455,15 @@
   "bank": "Kotak Mahindra",
   "validityEnd": null,
   "batchSha256": "7bbcaf34c219fb90b3e2a55c03f0a96bc550dc3a0edff3f4d1e4a14af2798bba"
+ },
+ {
+  "date": "2026-12-28",
+  "publishedAt": "2026-12-28T07:20:52+00:00",
+  "contentCode": "HACK-CANCASH-01",
+  "type": "HACK",
+  "title": "Canara Bank - Card Cash Limit Falls to Rs 20,000 From 1 January",
+  "bank": "Canara Bank",
+  "validityEnd": null,
+  "batchSha256": "73d9cd487641bbc5f8b8ed6c8c6d38bd00167e2733c5a2481d2174b849ce79be"
  }
 ]

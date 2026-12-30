@@ -52,7 +52,8 @@
   "bank": "American Express",
   "validityEnd": "Ongoing",
   "batchSha256": "4899df7751da0ce694e4332e4380bf8a219ddd6453d9455794f6590e01b33e27",
-  "source": "Prem chat instruction 2026-12-20"
+  "source": "Prem chat instruction 2026-12-20",
+  "republishedAt": "2026-12-30T14:32:00+00:00"
  },
  {
   "date": "2026-12-19",
@@ -283,7 +284,8 @@
   "bank": "American Express",
   "validityEnd": "Ongoing",
   "batchSha256": "498c2b3ee51b751f04d23d1a6c9511cb9766f9f3422c40c241c2dc7844aca8ad",
-  "source": "Prem chat instruction 2026-12-20"
+  "source": "Prem chat instruction 2026-12-20",
+  "republishedAt": "2026-12-30T14:34:28+00:00"
  },
  {
   "date": "2026-12-06",
@@ -304,7 +306,8 @@
   "title": "Kotak Rs 99 Redemption Fee - Redeem Points Free Before 10 January 2027",
   "bank": "Kotak Mahindra",
   "validityEnd": "2027-01-09",
-  "batchSha256": "0c5a4400f762a06cdcc6561d63c9ca90e40bbc1ebcd629ae71aa919581d855a3"
+  "batchSha256": "0c5a4400f762a06cdcc6561d63c9ca90e40bbc1ebcd629ae71aa919581d855a3",
+  "republishedAt": "2026-12-30T14:25:00+00:00"
  },
  {
   "date": "2026-12-21",
@@ -475,5 +478,49 @@
   "bank": "IndusInd Bank",
   "validityEnd": "2027-01-31",
   "batchSha256": "73d9cd487641bbc5f8b8ed6c8c6d38bd00167e2733c5a2481d2174b849ce79be"
+ },
+ {
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T14:05:00+00:00",
+  "contentCode": "INDUS-APOLLO-01",
+  "type": "DEAL",
+  "title": "IndusInd x Apollo 24|7 - Full Health Screen of 54 Tests for Rs 799",
+  "bank": "IndusInd Bank",
+  "validityEnd": "2027-01-31",
+  "batchSha256": "995071603bc09c5abead47a8d055dae639d0dc2d7664699bf9cd9d39879eae4d",
+  "source": "Prem chat instruction 2026-12-30"
+ },
+ {
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T14:05:00+00:00",
+  "contentCode": "CANARA-ADANI-01",
+  "type": "DEAL",
+  "title": "Canara Bank x Adani One - 20% Off Hotels on Wednesdays and Saturdays",
+  "bank": "Canara Bank",
+  "validityEnd": "2027-03-31",
+  "batchSha256": "995071603bc09c5abead47a8d055dae639d0dc2d7664699bf9cd9d39879eae4d",
+  "source": "Prem chat instruction 2026-12-30"
+ },
+ {
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T14:05:00+00:00",
+  "contentCode": "RUPAY-DISTRICT-01",
+  "type": "DEAL",
+  "title": "RuPay x District - 15% Off Weekend Dining up to Rs 1,000",
+  "bank": "Canara Bank",
+  "validityEnd": "2027-03-28",
+  "batchSha256": "995071603bc09c5abead47a8d055dae639d0dc2d7664699bf9cd9d39879eae4d",
+  "source": "Prem chat instruction 2026-12-30"
+ },
+ {
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T14:20:00+00:00",
+  "contentCode": "IDFC-MUMDF-01",
+  "type": "DEAL",
+  "title": "IDFC FIRST x Mumbai Duty Free - 10% Off up to Rs 1,500 on Adani One",
+  "bank": "IDFC First Bank",
+  "validityEnd": "2027-01-31",
+  "batchSha256": "995071603bc09c5abead47a8d055dae639d0dc2d7664699bf9cd9d39879eae4d",
+  "source": "Prem chat instruction 2026-12-30"
  }
 ]

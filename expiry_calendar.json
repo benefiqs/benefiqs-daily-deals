@@ -160,6 +160,21 @@
     "contentCode": "INDUS-FABHTL-01",
     "title": "IndusInd x FabHotels - Flat 25% Off Hotel Stays",
     "validityEnd": "2027-01-31"
+   },
+   {
+    "contentCode": "INDUS-YATRA-01",
+    "title": "IndusInd x Yatra - Up to Rs 4,000 Off International Flights Every Month",
+    "validityEnd": "2027-01-31"
+   },
+   {
+    "contentCode": "INDUS-APOLLO-01",
+    "title": "IndusInd x Apollo 24|7 - Full Health Screen of 54 Tests for Rs 799",
+    "validityEnd": "2027-01-31"
+   },
+   {
+    "contentCode": "IDFC-MUMDF-01",
+    "title": "IDFC FIRST x Mumbai Duty Free - 10% Off up to Rs 1,500 on Adani One",
+    "validityEnd": "2027-01-31"
    }
   ],
   "2027-03-01": [
@@ -169,10 +184,22 @@
     "validityEnd": "2027-02-28"
    }
   ],
+  "2027-03-29": [
+   {
+    "contentCode": "RUPAY-DISTRICT-01",
+    "title": "RuPay x District - 15% Off Weekend Dining up to Rs 1,000",
+    "validityEnd": "2027-03-28"
+   }
+  ],
   "2027-04-01": [
    {
     "contentCode": "SBI-CLEARTAX-01",
     "title": "SBI Card x ClearTax - 75% Off on All Tax Filing Plans",
+    "validityEnd": "2027-03-31"
+   },
+   {
+    "contentCode": "CANARA-ADANI-01",
+    "title": "Canara Bank x Adani One - 20% Off Hotels on Wednesdays and Saturdays",
     "validityEnd": "2027-03-31"
    }
   ]
